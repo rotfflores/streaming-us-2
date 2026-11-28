@@ -81,4 +81,30 @@ const carta=[
 Object.assign(c.final,{titulo:'Itzel, quiero seguir contigo',imagen:portada(11),sinopsis:'Una carta de Marco para ti y cinco preguntas para seguir escribiendo nuestra historia.',preguntas:['¿Qué recuerdo te emocionó más al ver nuestras películas?','¿Qué es lo que más te gusta de nuestra historia?','¿Qué sentiste al volver a mirar la pedida y el cumpleaños con mariachi?','¿Qué viaje o sueño te gustaría que planeáramos juntos?','¿Qué te gustaría decirme para nuestro siguiente capítulo?'],carta:()=>carta});
 c.creditos=[['Protagonistas','Marco & Itzel'],['Con todo mi amor','Marco Aguirre'],['Nuestra fecha','9 de abril de 2025'],['Un recuerdo','Nuestro primer viaje juntos'],['Una pregunta','Cuando te pedí matrimonio'],['Una celebración','Tu primer cumpleaños con mariachi'],['Banda sonora',tracks.map(t=>t.titulo).join(' · ')],['Paisajes y detalles','Escenas de ambiente · Pexels'],['Lo que viene','Seguir eligiéndonos'],['','Te amo, Itzel. ♡']];
 c.postCreditos={imagen:foto(11),etiqueta:'NUESTRA HISTORIA CONTINÚA',texto:'Itzel, todavía nos quedan muchas escenas por vivir…',anuncio:'Contigo, otra vez',subtitulo:'Más recuerdos, más abrazos y un futuro que elijamos juntos.',sorpresa:'Mi deseo es seguir haciendo espacio para nosotros. Te amo. — Marco'};
+// Capítulo añadido a pedido de Marco: gratitud por su hija, sin retirar escenas previas.
+const nuevaFoto=n=>`assets/fotos/bebe-${String(n).padStart(2,'0')}.webp`;
+const nuevoVideo={img:'assets/video/bebe-01.mp4',poster:'assets/fotos/bebe-video-01.webp'};
+c.temporadas[3].episodios[0].escenas.push(
+ scene({img:nuevaFoto(1),poster:nuevaFoto(1)},'Itzel, gracias por la bebé que me diste.','Verlas juntas es un regalo inmenso para mí.'),
+ scene({img:nuevaFoto(2),poster:nuevaFoto(2)},'Nuestra hija también llena de amor','los momentos que compartimos.'),
+ scene({img:nuevaFoto(3),poster:nuevaFoto(3)},'Su carita dormida me recuerda','todo lo hermoso que estamos viviendo.'),
+ scene({img:nuevaFoto(4),poster:nuevaFoto(4)},'Gracias por traerla a nuestras vidas.','Quiero cuidar y agradecer este regalo cada día.'),
+ scene({img:nuevaFoto(5),poster:nuevaFoto(5)},'Verte con ella me conmueve, Itzel.','Las amo con todo mi corazón.'),
+ scene({img:nuevaFoto(6),poster:nuevaFoto(6)},'Nuestra bebé, entre tus brazos y los míos.','Una nueva parte de nuestra historia.'),
+ scene(nuevoVideo,'Y este video guarda un instante más','de nuestra pequeña. Gracias por ella. — Marco')
+);
+c.temporadas[4].episodios[0].escenas.push(
+ scene({img:nuevaFoto(1),poster:nuevaFoto(1)},'Hoy quiero darte las gracias también','por nuestra bebé, Itzel.'),
+ scene({img:nuevaFoto(5),poster:nuevaFoto(5)},'Verlas juntas llena de ternura','cada parte de nuestra historia.'),
+ scene(nuevoVideo,'Gracias por la hija que me diste.','Las amo y quiero estar presente para ustedes. — Marco')
+);
+c.temporadas[4].episodios[2].escenas.push(
+ scene({img:nuevaFoto(6),poster:nuevaFoto(6)},'Entre mis sueños para lo que viene','está acompañarlas a las dos con amor.'),
+ scene({img:nuevaFoto(3),poster:nuevaFoto(3)},'Cuidar de nuestra bebé','y seguir construyendo nuestra familia contigo.')
+);
+c.extras.push({titulo:'Gracias por nuestra bebé',img:nuevaFoto(1),texto:'Itzel, gracias por la bebé que me diste. Estas fotos y este video guardan una parte nueva y preciosa de nuestra historia.'});
+const cartaAnterior=c.final.carta;
+c.final.carta=()=>cartaAnterior()+'\n\nItzel, quiero darte gracias por nuestra bebé. Al ver estas fotos de ustedes juntas y mirar su carita, siento una ternura que me cuesta explicar. Gracias por la hija que me diste y por todo el amor que hoy llena nuestra historia. Quiero estar presente para las dos, cuidarlas y acompañarlas cada día. Las amo con todo mi corazón. — Marco';
+c.creditos.push(['Nuestra hija','Gracias por nuestra bebé, Itzel']);
+
 })();
