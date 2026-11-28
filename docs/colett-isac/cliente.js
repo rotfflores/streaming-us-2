@@ -66,7 +66,7 @@ window.TDN={
   "acceso": {
     "demo": false,
     "cualquierClave": false,
-    "password": "",
+    "password": "dd9478e1328ad37b780ac8da7e63922e3b55066a56393c0e6f1af2a2163bab46",
     "pistaPassword": "",
     "estreno": ""
   },
