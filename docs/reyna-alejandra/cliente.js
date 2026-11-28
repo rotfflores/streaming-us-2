@@ -17,7 +17,7 @@
  const scenes=rows=>rows.map(([m,...t])=>scene(m,t));
  const film=(num,titulo,n,track,sinopsis,rows)=>({num,tipo:'pelicula',titulo,anio:2026,clasificacion:'TP',imagen:portada(n),musica:track.src,cancion:track.titulo,top10:num===0,sinopsis,creditos:[['Para',nombre],['Con cariño',A],['Un regalo','Para alegrarte el día'],['Banda sonora',track.titulo]],episodios:[{titulo,duracion:88,descripcion:sinopsis,escenas:scenes(rows),interaccion:null,recompensa:''}]});
  const films=[
- film(0,'Qué bonito coincidir',2,tracks[0],'Hay personas a quienes queremos dedicarles algo especial. Alejandra, estas imágenes y palabras son mi manera de hacerlo.',[
+ film(0,'Qué bonito coincidir',2,{...tracks[0],src:'assets/audio/vibra-perfecta-entrada-limpia.mp3'},'Hay personas a quienes queremos dedicarles algo especial. Alejandra, estas imágenes y palabras son mi manera de hacerlo.',[
  [1,'Alejandra, este momento es para ti.','Quiero regalarte una sonrisa.'],
  [2,'Entre tantas cosas de cada día,','hoy quiero detenerme a decirte algo.'],
  ['cielo','Te quiero.','Y me alegra poder expresártelo así.'],
