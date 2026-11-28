@@ -6,10 +6,12 @@
  const ambiente=n=>`assets/ambiente/${n}.webp`;
  const sunset={img:'assets/ambiente/atardecer.mp4',poster:ambiente('atardecer')};
  const olas={img:'assets/ambiente/olas.mp4',poster:ambiente('olas')};
+ const recuerdo1={img:'assets/video/recuerdo-01.mp4',poster:'assets/fotos/video-01.webp'};
+ const recuerdo2={img:'assets/video/recuerdo-02.mp4',poster:'assets/fotos/video-02.webp'};
  const tracks=[['Vibra Perfecta — Julión Álvarez y su Norteño Banda','vibra-perfecta'],['Me Hace Tanto Bien — Yuridia y Edén Muñoz','me-hace-tanto-bien'],['Regalo de Dios — Julión Álvarez y su Norteño Banda','regalo-de-dios']].map(([titulo,slug])=>({titulo,src:`assets/audio/${slug}.mp3`}));
  Object.assign(c.pareja,{nombreA:A,nombreB:B,nombreCompletoA:A,nombreCompletoB:nombre,apodos:[B],apodo:B,fechaInicio:'',anioInicio:'',anios:0,aniosManual:0,fechaCodigo:'',ciudad:'',primeraCita:'',cancion:tracks[0].titulo,artista:'Julión Álvarez y su Norteño Banda',viajes:[],dificiles:[],anecdota:'',culpableAnecdota:2,gustosB:[],suenos:['Compartir más momentos con calma','Darnos ánimo para nuestras metas','Cuidar los detalles y la compañía'],mensajeFinal:'Alejandra, este regalo es una forma de decirte que te quiero y de desearte cosas bonitas. Con cariño, Reyna.'});
  Object.assign(c.fotos,{hero:'assets/fotos/hero.webp',perfilB:foto(1),perfilPareja:foto(2),t0:foto(1),t1:foto(4),t2:foto(7),t3:foto(8),t4:foto(11),t5:foto(12),t6:foto(15),t7:foto(16),final:portada(15),puzzle:foto(2),puzzle2:foto(8),postCreditos:foto(15)});
- Object.assign(c.media,{intro:'assets/audio/intro.mp3',temporadas:tracks.map(t=>t.src),canciones:tracks.map(t=>t.titulo),musica:'',videoFinal:'assets/video/para-alejandra.mp4',audioRemitente:''});
+ Object.assign(c.media,{intro:'assets/audio/intro.mp3',temporadas:tracks.map(t=>t.src),canciones:tracks.map(t=>t.titulo),musica:'',videoFinal:'assets/video/para-alejandra-con-videos.mp4',audioRemitente:''});
  Object.assign(c.acceso,{demo:false,password:'alejandra',pistaPassword:'Tu primer nombre, en minúsculas.',estreno:''});
  Object.assign(c.notificacion,{whatsapp:'525628407234',email:'',endpoint:''});
  Object.assign(c.sitio,{url:'https://streaming-us-2.rotfstudio.com/reyna-alejandra/index.html?compartir=1',coincidencia:100,clasificacion:'TP',clasificacionTexto:'Un regalo de cariño',heroTag:'SOLO PARA ALEJANDRA',heroTop:'Una dedicatoria de Reyna',sinopsis:'Alejandra Rodríguez conde, hoy la protagonista eres tú. Fotos, canciones y palabras para recordarte cuánto te quiero. Cuatro películas y una serie hechas para regalarte un momento bonito.',generos:['Para ti','Con cariño','Momentos que guardo'],filaRecomendada:'Un detalle para alegrarte el día'});
@@ -23,6 +25,7 @@
  ['cielo','Te quiero.','Y me alegra poder expresártelo así.'],
  [3,'Hay fotos que invitan','a quedarse un ratito mirando.'],
  [4,'Estas las elegí para acompañar','unas palabras con mucho cariño.'],
+ [recuerdo1,'También quería guardar estas risas.','Un momento para volver a sonreír.'],
  [5,'No hace falta una fecha especial','para tener un detalle contigo.'],
  [6,'Ni una ocasión enorme','para decir que alguien nos importa.'],
  [sunset,'Ojalá, mientras ves esto,','sientas cerca mi cariño.'],
@@ -35,6 +38,7 @@
  [8,'No necesitas hacer algo extraordinario','para merecer palabras bonitas.'],
  [9,'Mereces cariño en los días alegres','y también en los que cuestan más.'],
  [10,'Mereces tiempo para respirar,','para descansar y sentirte bien.'],
+ [recuerdo2,'Hay detalles que alegran el día.','Como volver a mirar este video.'],
  [olas,'Deseo que encuentres compañía','que te escuche con respeto.'],
  [11,'Y que nunca te falten motivos','para sonreír con ganas.'],
  [12,'Gracias por estar en estas fotos','y en esta dedicatoria.'],
@@ -46,6 +50,7 @@
  ['horizonte','En tener ganas de estar presentes','y disfrutar la compañía.'],
  [13,'Quiero que haya más momentos','que nos dé gusto recordar.'],
  [14,'Más razones para reír,','más tiempo para conversar.'],
+ [recuerdo1,'Estas risas también tienen','su lugar en este regalo.'],
  [15,'Más pequeños detalles','que digan: me importas.'],
  [sunset,'No sé qué traerá el mañana.','Hoy te deseo cosas bonitas.'],
  [16,'Y me ilusiona que podamos','seguir compartiendo buenos momentos.'],
@@ -57,6 +62,7 @@
  [1,'Que cada paso, por pequeño que sea,','te acerque a lo que tú deseas.'],
  [4,'Quiero darte ánimo','para lo que decidas intentar.'],
  [6,'Que no te falten descanso,','compañía y motivos para reír.'],
+ [recuerdo2,'Ojalá este recuerdo te regale','otra sonrisa hoy.'],
  [olas,'Que puedas pedir apoyo','cuando lo necesites.'],
  [7,'Que reconozcas lo valiosa que eres,','también en los días de duda.'],
  [13,'Y que este detalle te recuerde','que te tengo mucho cariño.'],
@@ -64,11 +70,11 @@
  const ep=(titulo,descripcion,track,rows)=>({titulo,descripcion,duracion:66,musica:track.src,cancion:track.titulo,escenas:scenes(rows),interaccion:null,recompensa:''});
  const serie={num:4,tipo:'serie',titulo:'Todavía hay cosas bonitas',anio:2026,clasificacion:'TP',imagen:portada(4),musica:tracks[1].src,cancion:tracks[1].titulo,sinopsis:'Tres capítulos con palabras de cariño, gratitud y buenos deseos para lo que viene.',creditos:[['Para',nombre],['Con cariño',A]],episodios:[
  ep('Un momento para ti','Una pausa entre las prisas para recordarte que mereces cariño y calma.',tracks[1],[
- [3,'Por un momento,','deja las prisas afuera.'],[6,'Este pequeño espacio','lo preparé pensando en ti.'],['rosas','Quiero que te sientas apreciada,','sin tener que demostrar nada.'],[9,'Que puedas disfrutar la música','y quedarte con las palabras bonitas.'],[10,'Ojalá esta pausa te acompañe','con una sonrisa.'],[15,'Te quiero, Alejandra.','Eso es lo que hoy quería decirte.']]),
+ [3,'Por un momento,','deja las prisas afuera.'],[6,'Este pequeño espacio','lo preparé pensando en ti.'],['rosas','Quiero que te sientas apreciada,','sin tener que demostrar nada.'],[recuerdo1,'Hay momentos que dan ganas','de volver a mirar.'],[9,'Que puedas disfrutar la música','y quedarte con las palabras bonitas.'],[10,'Ojalá esta pausa te acompañe','con una sonrisa.'],[15,'Te quiero, Alejandra.','Eso es lo que hoy quería decirte.']]),
  ep('Detalles que quiero cuidar','Deseos sencillos para compartir tiempo, escucharnos y acompañarnos con respeto.',tracks[2],[
- [1,'Quiero cuidar los detalles.','Esos que nacen de poner atención.'],[7,'Hacer tiempo para escuchar,','para preguntar y conversar.'],[12,'Tener presente que el cariño','también se expresa con acciones.'],[sunset,'Que podamos compartir','con confianza y respeto.'],[14,'Y que nunca se vuelva costumbre','dejar para después lo bonito.'],[16,'Esta dedicatoria es un detalle.','El cariño con que va es enorme.']]),
+ [1,'Quiero cuidar los detalles.','Esos que nacen de poner atención.'],[7,'Hacer tiempo para escuchar,','para preguntar y conversar.'],[recuerdo2,'Que sigamos encontrando','motivos para sonreír.'],[12,'Tener presente que el cariño','también se expresa con acciones.'],[sunset,'Que podamos compartir','con confianza y respeto.'],[14,'Y que nunca se vuelva costumbre','dejar para después lo bonito.'],[16,'Esta dedicatoria es un detalle.','El cariño con que va es enorme.']]),
  ep('Lo que deseo para mañana','Ánimo para tus metas y ganas de crear nuevos recuerdos, paso a paso.',tracks[0],[
- [4,'Para mañana te deseo ilusión.','De esa que da ganas de empezar.'],[8,'Que encuentres tus propias metas','y disfrutes cada pequeño avance.'],['horizonte','Que podamos darnos ánimo','sin imponer un camino.'],[11,'Me gustaría seguir compartiendo','momentos que nos hagan bien.'],[13,'Y guardar nuevas fotos,','nuevas risas y nuevas conversaciones.'],[2,'Todavía hay cosas bonitas por vivir.','Con mucho cariño, Reyna.']])
+ [4,'Para mañana te deseo ilusión.','De esa que da ganas de empezar.'],[8,'Que encuentres tus propias metas','y disfrutes cada pequeño avance.'],['horizonte','Que podamos darnos ánimo','sin imponer un camino.'],[11,'Me gustaría seguir compartiendo','momentos que nos hagan bien.'],[recuerdo1,'Más videos, más risas,','más momentos para guardar.'],[13,'Y guardar nuevas fotos,','nuevas risas y nuevas conversaciones.'],[2,'Todavía hay cosas bonitas por vivir.','Con mucho cariño, Reyna.']])
  ]};
  c.temporadas.splice(0,c.temporadas.length,...films,serie);
  c.extras=[{titulo:'Un detalle con tu nombre',img:foto(1),texto:'Alejandra Rodríguez conde: estas fotos, canciones y palabras son una dedicatoria de Reyna para ti.'},{titulo:'Sin esperar una fecha',img:foto(4),texto:'No hace falta un aniversario para regalarte un momento de cariño. Hoy simplemente quise tener este detalle contigo.'},{titulo:'Fotos para volver a mirar',img:foto(8),texto:'Una selección de imágenes compartidas para acompañar lo que quiero decirte: te quiero y deseo que estés bien.'},{titulo:'Mis buenos deseos',img:foto(15),texto:'Que encuentres calma, compañía y ánimo para las metas que tú elijas. Que haya muchos momentos bonitos por delante.'}];
