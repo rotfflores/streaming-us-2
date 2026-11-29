@@ -64,12 +64,13 @@ window.TDN = (function () {
     cant2:   { musica: A("cant-help-b"),       cancion: "Can't Help Falling In Love · Elvis Presley" },
     lover:   { musica: A("lover-a"),           cancion: "Lover · Taylor Swift" },
     song:    { musica: A("your-song-b"),       cancion: "Your Song · Rita Ora" },
-    baila:   { musica: A("baila-b"),           cancion: "Baila Mi Corazón · Belanova" }
+    baila:   { musica: A("baila-b"),           cancion: "Baila Mi Corazón · Belanova" },
+    si:      { musica: A("si-pudiera"),        cancion: "Si Pudiera · Manuel Medrano" }
   };
   const M = {
     intro: "assets/audio/intro.mp3",
     temporadas: [T.polvo.musica, T.contigo.musica, T.just.musica, T.aire.musica, T.cant.musica, T.lover.musica],
-    canciones: [T.polvo.cancion, T.contigo.cancion, T.just.cancion, T.aire.cancion, T.cant.cancion, T.lover.cancion, T.song.cancion, T.baila.cancion],
+    canciones: [T.polvo.cancion, T.contigo.cancion, T.just.cancion, T.aire.cancion, T.cant.cancion, T.lover.cancion, T.song.cancion, T.baila.cancion, T.si.cancion],
     musica: "",
     videoFinal: "assets/video/v/continuara.mp4?v=1",
     audioRemitente: ""
@@ -94,8 +95,8 @@ window.TDN = (function () {
     heroTag: "UNA PRODUCCIÓN DE BERENICE",
     heroTop: "N.º 1 en el corazón de Berenice",
     sinopsis: `Soy polvo enamorado, y contigo me encontré. ` +
-              `8 películas y 2 series originales de ${P.nombreA} solo para ti, ${P.nombreB}.`,
-    estrenoTexto: `8 películas y 2 series originales para ti, ${P.nombreB}`,
+              `9 películas y 2 series originales de ${P.nombreA} solo para ti, ${P.nombreB}.`,
+    estrenoTexto: `9 películas y 2 series originales para ti, ${P.nombreB}`,
     generos: ["Romance", "Believe in Yourself", "Basada en hechos reales"],
     filaRecomendada: "Para Reyna Isabel"
   };
@@ -330,7 +331,23 @@ window.TDN = (function () {
           V("continuara", "Esta historia continúa…", "Ahora te toca a ti: ve a El Final. ❤️")
         ], "Ya puedes ver: EL FINAL 🔴")
       ]
-    }
+    },
+
+    /* ===== PELÍCULA EXTRA (agregada después de las series para no mover los índices) ===== */
+    peli(10, "Si Pudiera", T.si, fo("p58"),
+      "Luces azules, Manuel Medrano en vivo y nosotras cantando. Una película para aquel concierto y para todo lo que haría por ti si pudiera.",
+      "Si pudiera, te buscaría una y otra vez.", [
+        V("medrano", "Si pudiera", "darle vueltas a la tierra una y otra vez…"),
+        Fv("p58", "…te volvería a buscar a ti,", "con tus mismos ojos."),
+        V("concierto", "Aquella noche de luces azules", "la canto contigo en el corazón."),
+        Fv("p13", "Con tu misma boca", "y con tu misma piel."),
+        Fv("p25", "Si pudiera detener el tiempo,", "lo haría en un momento así."),
+        V("medrano", "Cantar a tu lado", "es de las cosas más bonitas que tengo."),
+        Fv("p21", "Contigo comprendí", "lo que de verdad quiero."),
+        Fv("p32", "Y no quiero perderme", "ni un momento más a tu lado."),
+        V("nosotras", "Si pudiera elegir mil veces,", "te elegiría a ti mil veces."),
+        Fv("p04", "Te amo, Reyna Isabel.", "Una y otra vez. ❤️")
+      ], { max: 94, recompensa: "Cupón: otro concierto juntas, tú eliges a quién vamos a ver 🎤" })
   ];
 
   /* 6. DETRÁS DE CÁMARAS */
@@ -345,7 +362,7 @@ window.TDN = (function () {
   /* 7. TEMPORADA FINAL */
   const final = {
     titulo: "El Final: Tu Turno",
-    sinopsis: "Después de 8 películas y 2 series, la protagonista toma la palabra. En este final, tú escribes el guion.",
+    sinopsis: "Después de 9 películas y 2 series, la protagonista toma la palabra. En este final, tú escribes el guion.",
     imagen: F.final,
     preguntas: [
       "¿Cuál es tu película o serie favorita de este regalo y por qué?",
