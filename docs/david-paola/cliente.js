@@ -62,3 +62,114 @@ Object.assign(c.final,{titulo:'Paola, te elegiría en mil vidas',imagen:portada(
 c.creditos=[['Protagonistas','David & Paola'],['Para','Mi Cenicienta'],['De','Aquel camillero que se enamoró de ti'],['Nuestro comienzo','Una sala de urgencias durante la pandemia'],['Gracias','Por creer en mí y por compartir tu vida conmigo'],['Nuestro sueño','Llegar juntos a viejitos'],['Banda sonora',tracks.map(t=>t.titulo).join(' · ')],['Una promesa','En mil vidas volvería a casarme contigo'],['','Tu novio, tu esposo, tu eterno enamorado']];
 c.postCreditos={imagen:foto(28),etiqueta:'NUESTRA HISTORIA CONTINÚA',texto:'Mi Cenicienta, todavía quiero seguir conquistando tu corazón…',anuncio:'Mil vidas. Siempre tú.',subtitulo:'Tomando tu mano, hasta que Dios nos permita llegar a viejitos.',sorpresa:'Con todo mi amor, tu novio, tu esposo, tu eterno enamorado. — David'};
 })();
+
+/* Nuestra temporada: escenas personales distribuidas sin repetir medios en el catálogo. */
+(()=>{
+const c=window.TDN;
+const f=n=>`assets/fotos/foto-${String(n).padStart(2,'0')}.webp`;
+const p=n=>`assets/fotos/portada-${String(n).padStart(2,'0')}.webp`;
+const v=n=>`assets/video/recuerdo-${String(n).padStart(2,'0')}.mp4`;
+const tracks=c.media.temporadas,songs=c.media.canciones;
+const durations={"assets/video/recuerdo-01.mp4": 18.368, "assets/video/recuerdo-02.mp4": 223.133333, "assets/video/recuerdo-03.mp4": 28.582993, "assets/video/recuerdo-04.mp4": 24.148005, "assets/video/recuerdo-05.mp4": 17.2, "assets/video/recuerdo-06.mp4": 15.625, "assets/video/recuerdo-07.mp4": 121.5, "assets/video/recuerdo-08.mp4": 20.697007, "assets/video/recuerdo-09.mp4": 23.181995, "assets/video/recuerdo-10.mp4": 20.673991, "assets/video/recuerdo-11.mp4": 43.063545};
+const scene=([m,...texto])=>{
+ const src=typeof m==='number'?f(m):m;
+ if(!src)return {texto:texto.join('\n'),duracion:12};
+ const vid=src.endsWith('.mp4');
+ return {img:src,poster:vid?src.replace('video/recuerdo-','fotos/video-').replace('.mp4','.webp'):src,texto,duracion:vid?Math.max(4,Math.min(12,(durations[src]||13)-.15)):12};
+};
+const episode=(titulo,descripcion,k,rows)=>{
+ const escenas=rows.map(scene);
+ return {titulo,descripcion,duracion:6+escenas.reduce((n,s)=>n+s.duracion,0),musica:tracks[k],cancion:songs[k],escenas,interaccion:null,recompensa:''};
+};
+const film=(num,titulo,cover,k,sinopsis,rows)=>({num,tipo:'pelicula',titulo,imagen:p(cover),anio:'',clasificacion:'TP',top10:num===0,musica:tracks[k],cancion:songs[k],sinopsis,creditos:[['Para','Paola, mi Cenicienta'],['De','David, tu eterno enamorado'],['Banda sonora',songs[k]]],episodios:[episode(titulo,sinopsis,k,rows)]});
+const movies=[
+film(0,'Volvería a aquella sala',1,2,'El encuentro al que regresaría: aquella sala de urgencias durante la pandemia, donde comenzó nuestra historia.',[
+ [1,'Si pudiera vivir mi vida otra vez,','hay un encuentro que volvería a buscar.'],
+ [2,'Regresaría a aquella sala de urgencias,','al comienzo de nuestra historia.'],
+ [3,'Durante la pandemia te conocí.','Y mi vida encontró un nuevo significado.'],
+ [4,'Aquel camillero se enamoró de ti.','Hoy sigue agradeciendo haberte encontrado.'],
+ [v(1),'Volvería para conocerte de nuevo,','para enamorarme y volver a elegirte.']]),
+film(1,'Gracias por creer en mí',5,3,'Tu confianza me inspira a cambiar. Una película para agradecerte que compartas tu vida conmigo.',[
+ [5,'Paola, gracias por creer en mí.','No quiero dejar ese gracias para después.'],
+ [6,'Tu confianza significa muchísimo.','Quiero honrarla con mis acciones.'],
+ [7,'Gracias por inspirarme a cambiar,','por las ganas de ser mejor que despiertas en mí.'],
+ [8,'Quiero escucharte con atención,','hacerte sentir acompañada cada día.'],
+ [v(3),'Gracias por compartir tu vida conmigo.','Qué bendición poder llamarte mi esposa.']]),
+film(2,'Mi Cenicienta',9,0,'La mujer que sigo queriendo conquistar. Una dedicatoria a mi esposa, mi Cenicienta.',[
+ [9,'Te amo, mi Cenicienta.','Con la misma ilusión de seguir enamorándote.'],
+ [10,'Ser tu esposo me da nuevas razones','para cuidar lo que te hace sonreír.'],
+ [11,'Que no nos falten pequeños detalles,','abrazos que lleguen a tiempo.'],
+ [12,'Quiero que en mis palabras y mis gestos','puedas sentir lo importante que eres para mí.'],
+ [v(4),'Tu novio, tu esposo,','tu eterno enamorado. — David']]),
+film(3,'Mil vidas contigo',13,1,'En cada una de mis vidas volvería a casarme contigo. Mi deseo es seguir tomando tu mano.',[
+ [13,'Si tuviera mil vidas,','en cada una volvería a elegirte.'],
+ [14,'No me cansaría de mirarte,','de contemplar el color de tus ojos.'],
+ [15,'De acercarme para decirte te amo,','de hacer espacio para nosotros.'],
+ [16,'Quiero seguir tomándote de la mano,','agradeciendo la vida que compartimos.'],
+ [v(2),'En cada una de esas mil vidas, Paola,','volvería a casarme contigo.']]),
+film(5,'Volvería a casarme contigo',48,0,'Nuestros anillos, nuestras miradas y una elección que quiero renovar en los detalles de cada día.',[
+ [48,'Esta imagen guarda nuestros anillos.','Y una elección que volvería a hacer.'],
+ [35,'Me emociona volver a mirarnos así,','encontrar el amor en nuestra cercanía.'],
+ [36,'No quiero dejarlo todo en una promesa.','Quiero llevar ese amor a lo cotidiano.'],
+ [50,'En un beso, en una conversación,','en las ganas de entendernos mejor.'],
+ [v(5),'Paola, volvería a casarme contigo.','Y quiero seguir eligiéndote hoy.']]),
+film(6,'Los detalles que te dicen te amo',29,4,'Flores, miradas y palabras para seguir conquistando tu corazón.',[
+ [29,'Me gusta imaginar detalles para ti,','buscar maneras de hacerte sonreír.'],
+ [30,'Estas flores me recuerdan','que el cariño también puede decirse sin palabras.'],
+ [43,'Quiero seguir mirándote con atención.','Hacerte sentir amada y escuchada.'],
+ [51,'Detener un instante las prisas,','acercarme a ti y regalarte un beso.'],
+ [v(6),'No quiero dejar de conquistar tu corazón.','Todavía tengo mucho amor para darte.']]),
+film(7,'La vida que compartimos',17,2,'Las fotos y los pequeños momentos que me recuerdan lo bonito de compartir la vida contigo.',[
+ [17,'Hay recuerdos que parecen sencillos,','pero guardan mucho de lo que siento por ti.'],
+ [18,'Me gusta volver a nuestras imágenes,','reconocernos en una mirada y en un gesto.'],
+ [19,'Gracias por cada momento compartido.','Por todo lo que hoy significa decir nosotros.'],
+ [20,'Quiero cuidar también los días tranquilos,','los ratitos que podemos dedicarnos.'],
+ [v(7),'Que nunca nos falten ganas','de compartir un momento más.']]),
+film(8,'Lo que nos falta por vivir',21,3,'Conversaciones, canciones y sueños que quisiera seguir construyendo de tu mano.',[
+ [21,'Todavía quiero seguir encontrándote','en un abrazo, en una mirada, en un beso.'],
+ [22,'Seguir contándote nuestra canción,','dándonos tiempo para estar cerquita.'],
+ [23,'Escuchar los sueños que tú elijas,','y compartir contigo también los míos.'],
+ [24,'Quiero que nuestro futuro tenga','paciencia, ternura y respeto.'],
+ [v(8),'Hasta que Dios nos permita llegar a viejitos,','mi deseo es caminar a tu lado.']])
+];
+const serie=c.temporadas.find(t=>t.num===4);
+serie.sinopsis='Nuestro encuentro, lo que despiertas en mí y ese juego de palabras que solo nosotros entendemos.';
+serie.episodios=[
+ episode('Elegirte otra vez','La decisión que quiero seguir cuidando en esta vida y en todas las que pudiera vivir.',4,[
+  [25,'Te elegiría otra vez, Paola.','Con las mismas ganas de acercarme a ti.'],
+  [26,'Quiero que el tiempo compartido','siga teniendo un lugar en nuestros días.'],
+  [27,'Y que nunca demos por hecho','lo bonito de tenernos cerca.'],
+  [v(9),'Si la vida volviera a comenzar,','volvería a enamorarme de ti.']]),
+ episode('Lo que despiertas en mí','Gratitud, ternura y las ganas de seguir siendo tu eterno enamorado.',2,[
+  [28,'Cada recuerdo guarda algo de nosotros.','Cada imagen me invita a agradecerte.'],
+  [31,'Gracias por las ganas de acercarme,','por lo bonito que siento al estar contigo.'],
+  [32,'Quiero seguir cuidando la confianza,','escucharte y hablarte con amor.'],
+  [v(10),'Me inspiras a cambiar y a crecer.','Gracias por creer en mí, mi Cenicienta.']]),
+ episode('Podría ser, alo mejor, quien sabe , tal vez, algún día','Nuestro juego de palabras y todos esos sueños que todavía podemos compartir.',3,[
+  [33,'Hay palabras que solo nosotros','sabemos decir con nuestra propia complicidad.'],
+  [34,'Podría ser, alo mejor,','quien sabe , tal vez, algún día.'],
+  [37,'Me gusta que tengamos algo tan nuestro.','Una manera de sonreír y de imaginar lo que viene.'],
+  [v(11),'Y entre tantos quizá, hay algo que sí sé:','te amo y quiero seguir a tu lado.']])
+];
+const second={num:9,tipo:'serie',titulo:'De tu mano, siempre',anio:'',clasificacion:'TP',imagen:p(45),musica:tracks[1],cancion:songs[1],sinopsis:'Tres capítulos sobre lo cotidiano, la cercanía y el deseo de llegar juntos a viejitos.',creditos:[['Para','Paola'],['Con todo mi amor','David']],episodios:[
+ episode('Lo bonito de lo cotidiano','Los días sencillos también merecen un lugar en nuestra historia.',1,[
+  [38,'Quiero que un gesto pequeño','pueda hacerte sentir cuánto te amo.'],
+  [39,'Seguir guardando estos recuerdos,','darle valor a lo que compartimos.'],
+  [40,'Encontrarnos también entre las cosas del día,','hacer una pausa para estar juntos.'],
+  [41,'Que la cercanía no dependa de una gran ocasión.','Quiero cuidarla en lo sencillo.']]),
+ episode('Nuestro lugar para volver','La compañía que quiero agradecer y cuidar contigo.',0,[
+  [42,'Me gusta pensar en todo lo que guardamos,','en las imágenes que ya son parte de nuestra vida.'],
+  [44,'Encontrarte en estos recuerdos','me devuelve las ganas de abrazarte.'],
+  [45,'Quiero que podamos seguir contándonos','lo que sentimos y lo que necesitamos.'],
+  [46,'Mi lugar para volver también es este:','un ratito cerquita de ti.']]),
+ episode('Hasta llegar a viejitos','Mi deseo es caminar contigo mientras Dios nos permita seguir compartiendo la vida.',3,[
+  [47,'Cuando pienso en lo que viene,','me ilusiona seguir teniendo tu mano cerca.'],
+  [49,'Quiero acompañarte con amor,','seguir agradeciendo la vida contigo.'],
+  [null,'Hasta que Dios nos permita llegar a viejitos,','quiero seguir conquistando tu corazón.'],
+  [null,'Con todo mi amor, David.','Tu novio, tu esposo, tu eterno enamorado.']])
+]};
+c.temporadas=[...movies,serie,second];
+c.sitio.sinopsis='Desde aquella sala de urgencias hasta los sueños que seguimos compartiendo. Ocho películas, dos series y nuestros recuerdos para decirte cuánto te amo, mi Cenicienta. — David';
+c.sitio.filaRecomendada='Volvería a aquella sala';
+c.paquete={nombre:'Nuestra temporada',precio:149,peliculas:8,series:2,juegos:3};
+})();
