@@ -88,7 +88,7 @@ html { scroll-padding-top: var(--nav-h); }
   margin: 0; padding: 10px 10px 16px; border: 1px solid #f7ddd596;
   background: #f8e9df; transform: rotate(-4deg); box-shadow: 0 20px 70px #0009;
 }
-.proposal-portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.proposal-portrait img { position: static; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
 .proposal-portrait figcaption { color: #713649; font-family: Georgia, serif; font-style: italic; font-size: 1rem; margin-top: 12px; }
 .credits-page .post-content { padding: 0; }
 .credits-page .post-label { color: #efc0c9; font-size: .875rem; letter-spacing: .18em; }
