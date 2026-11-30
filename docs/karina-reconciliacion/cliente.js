@@ -14,8 +14,6 @@ Gracias por abrirle espacio a este nuevo capítulo. Gracias por permitirnos inte
 
 Quiero que encontremos una forma más bonita de acompañarnos: poder hablar cuando algo nos preocupe, respetar nuestros tiempos y demostrar cariño también en los detalles pequeños. Quiero celebrar tus alegrías y ser una compañía que te haga bien.
 
-Quiero cuidarte y protegerte, Karina. Que a mi lado te sientas querida, tranquila y acompañada. Quiero que tengas la certeza de que siempre puedes contar conmigo: para escucharte cuando necesites hablar, abrazarte cuando el día pese y apoyarte en lo que sueñas. Me importan tu bienestar y tu corazón, y quiero demostrártelo con mi presencia, mi respeto y mis acciones. No solo en los días bonitos; también cuando necesites una mano, un refugio o alguien que te recuerde que no estás sola.
-
 No te prometo una vida sin diferencias. Mi deseo es que aprendamos a escucharnos, a pedir perdón con sinceridad y a convertir las palabras en hechos. Que cada uno pueda ser quien es y sentirse querido a tu lado.
 
 Hoy mi ilusión es volver a elegirnos y construir algo que podamos cuidar entre los dos, paso a paso. Sin apresurar lo que necesita tiempo. Con respeto, ternura y muchas ganas de hacerlo mejor.
