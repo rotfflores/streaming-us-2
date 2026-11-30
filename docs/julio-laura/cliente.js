@@ -4,6 +4,9 @@
   const foto=n=>`assets/fotos/foto-${String(n).padStart(2,'0')}.webp`;
   const portada=n=>`assets/fotos/portada-${String(n).padStart(2,'0')}.webp`;
   const ph=(n,...texto)=>({img:foto(n),poster:foto(n),texto});
+  const epFoto=(ep,n)=>`assets/episodios/ep${ep}/foto-${String(n).padStart(2,'0')}.webp`;
+  const pe=(ep,n,...texto)=>({img:epFoto(ep,n),poster:epFoto(ep,n),texto});
+  const debate=(n,...texto)=>({img:`assets/episodios/ep2/discusion-${n}.webp`,texto});
   const pa=(n,...texto)=>({img:`assets/ambiente/${n}.webp`,texto});
   const av=(n,...texto)=>({img:`assets/ambiente/${n}.mp4`,poster:`assets/ambiente/${n}-poster.webp`,texto});
   const carta=`Mi Laura:
@@ -39,34 +42,47 @@ Julio César`;
   const memory={tipo:'memory',titulo:'Un álbum de nosotros',pares:[foto(1),foto(4),foto(8),foto(12),foto(18),foto(24)],ok:'Cada recuerdo encuentra su lugar en nuestra historia.'};
   const film=(num,titulo,n,track,sinopsis,escenas,interaccion=null)=>({num,tipo:'pelicula',titulo,anio:'',clasificacion:'TP',imagen:portada(n),musica:tracks[track].src,cancion:tracks[track].titulo,top10:num<3,sinopsis,creditos:[['De',A],['Para',B],['Música',tracks[track].titulo]],episodios:[{titulo,duracion:74,descripcion:sinopsis,escenas,interaccion,recompensa:''}]});
   const peliculas=[
-    film(0,'La niña de mis cartas',8,1,'La historia empieza a los nueve años, entre cartas y las ganas de verla afuera de una tienda.',[
-      pa('atardecer','Nuestra historia empieza','cuando te conocí a los nueve años.'),
-      ph(3,'Entre 1999 y 2001','te conocí y comenzó nuestro primer noviazgo.'),
-      pa('cielo','Te mandaba cartas.','En ellas iba un poquito de mi corazón.'),
-      ph(5,'Buscaba la manera de verte','afuera de aquella tienda de abarrotes.'),
-      ph(7,'No sabía cuántos capítulos faltaban','para volver a encontrarnos.'),
-      ph(1,'Solo sabía que verte, Laura,','ya me hacía ilusión.')]),
-    film(1,'Antes de volver a nosotros',13,3,'El primer noviazgo, la separación de 2003 y aquel intento de volver en 2006.',[
-      ph(5,'De 2001 a 2003','fuimos novios.'),
-      pa('mar','A mediados de 2003','nuestros caminos se separaron.'),
-      ph(6,'En 2006 quise intentarlo otra vez.'),
-      pa('cielo','Salimos una sola vez.','Aún no era nuestro momento.'),
-      ph(8,'Cada uno siguió su camino','y vivió una etapa distinta.'),
-      ph(9,'Todavía faltaba un mensaje','que cambiaría nuestra historia.')]),
-    film(2,'Eras tú detrás del mensaje',11,2,'Facebook, una supuesta prima y el regreso de un amor que tenía mucho por vivir.',[
-      pa('cielo','En 2014 llegó un mensaje','por Facebook.'),
-      ph(7,'Al principio pensé','que hablaba con tu prima.'),
-      ph(10,'Hasta que me dijiste la verdad:','eras tú, Laura.'),
-      av('olas','A veces una conversación','abre de nuevo una puerta.'),
-      ph(11,'En abril de 2014','volvimos a ser nosotros.'),
-      ph(1,'Esta vez teníamos por delante','una vida para construir.')],quiz),
-    film(3,'El hogar que empezó contigo',9,4,'En 2015 empezaron a vivir juntos: el comienzo de una vida compartida.',[
-      ph(9,'En 2015 empezamos','a vivir juntos.'),
-      ph(12,'Nuestra historia dejó de ser','solo las ganas de vernos.'),
-      pa('atardecer','Empezó a ser compañía,','presencia y vida compartida.'),
-      ph(13,'Hoy agradezco poder llamarte','mi compañera.'),
-      ph(14,'Quiero cuidar este hogar contigo,','con respeto y con tiempo para los dos.'),
-      ph(1,'Porque la vida que más quiero','es la que compartimos.')],puzzle),
+    film(0,'Amor a primera vista',8,2,'Te conocí a los nueve años. Una mirada, unas cartas y las ganas de volver a verte: así comenzó nuestra historia.',[
+      pe(1,4,'Te conocí a los nueve años.','Todavía recuerdo la ilusión de verte.'),
+      pe(1,2,'Entre 1999 y 2001','comenzó nuestra primera historia.'),
+      pe(1,1,'Buscaba la manera de encontrarte','afuera de aquella tienda de abarrotes.'),
+      pe(1,3,'Te mandaba cartas.','Era mi forma de decirte que pensaba en ti.'),
+      pe(1,1,'Cuando me dijiste que sí,','empezó nuestro primer noviazgo.'),
+      pe(1,2,'Hoy lo miro y lo llamo así:','amor a primera vista.')]),
+    film(1,'Te perdí',13,10,'En 2003 pensé que era el final. En 2006 quise intentarlo otra vez, pero nuestros caminos todavía iban por separado.',[
+      pe(2,1,'Fuimos novios','hasta mediados de 2003.'),
+      debate(1,'En 2003 te perdí.','Sentí que sería el fin de nuestra historia.'),
+      debate(2,'Lo que había empezado con tanta ilusión','se convirtió en una despedida.'),
+      pe(2,2,'Me tocó aprender','a seguir sin ti.'),
+      pe(2,5,'Pero en 2006','lo intenté una vez más.'),
+      pe(2,7,'Salimos una sola vez.','Tú tenías otros planes.'),
+      pe(2,6,'Otra historia por escribir.','Todavía no era nuestro momento.'),
+      pe(2,4,'Y yo continué mi vida.'),
+      pe(2,3,'Cada uno siguió su camino.','Pasaron años antes de volver a hablar.'),
+      pe(2,1,'Entonces no lo sabíamos,','pero a nuestra historia le faltaban capítulos.')]),
+    film(2,'Me devolviste la fe',11,11,'Un mensaje de Facebook en 2014 abrió de nuevo la puerta. Eras tú, Laura, y me devolviste la ilusión de un nosotros.',[
+      pe(3,10,'En 2014 llegó un mensaje','por Facebook.'),
+      pe(3,4,'Al principio pensé','que estaba hablando con tu prima.'),
+      pe(3,5,'Hasta que me dijiste la verdad.','Eras tú, Laura.'),
+      pe(3,8,'Después de tantos años,','volvías a aparecer en mi vida.'),
+      pe(3,11,'La conversación nos acercó otra vez.','Y volvió la ilusión de encontrarnos.'),
+      pe(3,12,'En abril de 2014','volvimos a elegirnos.'),
+      pe(3,7,'Me devolviste la fe','en lo que todavía podíamos ser.'),
+      pe(3,1,'Quise volver a estar cerca de ti.','Esta vez, para construir algo juntos.'),
+      pe(3,9,'Nuestra historia encontró','una nueva oportunidad.'),
+      pe(3,3,'Volvieron los pequeños detalles','que hacen compañía.'),
+      pe(3,6,'Después vendrían más recuerdos,','más fotos y una vida compartida.'),
+      pe(3,2,'Aquel mensaje abrió el camino','a la familia que hoy somos.')],quiz),
+    film(3,'Contigo empezó mi hogar',9,4,'En 2015 dejamos de vivir solo de encuentros: empezamos a compartir una casa y a construir nuestra vida juntos.',[
+      pe(4,2,'En 2015 empezamos','a vivir juntos.'),
+      pe(4,3,'Ya no era solamente','esperar el momento de vernos.'),
+      pe(4,5,'Era compartir el día a día.','Hacer espacio para los dos.'),
+      pe(4,4,'Convertir lo cotidiano','en parte de nuestra historia.'),
+      pe(4,1,'Con el tiempo, nuestro nosotros','se convirtió en una familia.'),
+      pe(4,6,'Cada recuerdo me devuelve','a la alegría de tenerte cerca.'),
+      pe(4,7,'Gracias por lo que compartes','y por el cariño que das a nuestra familia.'),
+      pe(4,8,'Quiero estar presente,','acompañarte y hacer equipo contigo.'),
+      pe(4,9,'Laura, contigo empezó mi hogar.','Quiero seguir cuidándolo a tu lado.')],puzzle),
     film(4,'Tres nombres, una familia',5,0,'Cristofer, Laura Isabel y Óscar: los tres hijos que llenan esta historia.',[
       ph(5,'Nuestra historia creció','y aprendimos a ser familia.'),
       pa('cielo','26 de abril de 2017.','Nació nuestro primer hijo: Cristofer.'),
@@ -96,6 +112,10 @@ Julio César`;
       ph(24,'Quiero seguir compartiendo contigo','los años y los sueños que vienen.'),
       ph(1,'Te amo, Laura.','Desde aquellas cartas, contigo. — Julio César')])
   ];
+  peliculas[0].imagen=epFoto(1,1); peliculas[0].episodios[0].duracion=80;
+  peliculas[1].imagen=epFoto(2,2); peliculas[1].episodios[0].duracion=104;
+  peliculas[2].imagen=epFoto(3,12); peliculas[2].episodios[0].duracion=114;
+  peliculas[3].imagen=epFoto(4,4); peliculas[3].episodios[0].duracion=96;
   const serie=(num,titulo,n,track,sinopsis,episodios)=>({num,tipo:'serie',titulo,anio:'',clasificacion:'TP',imagen:portada(n),musica:tracks[track].src,cancion:tracks[track].titulo,sinopsis,creditos:[['Protagonistas','Julio César y Laura Reyes'],['Con amor de',A]],episodios:episodios.map(([titulo,escenas])=>({titulo,duracion:74,descripcion:titulo,escenas,interaccion:null,recompensa:''}))});
   const series=[
     serie(8,'Las vueltas que nos trajeron aquí',8,5,'Tres capítulos para recorrer el primer amor, el reencuentro y las decisiones que hicieron una familia.',[
@@ -117,9 +137,10 @@ Julio César`;
   c.temporadas.push(...peliculas,...series);
   c.extras=[{titulo:'Nuestra primera historia',img:foto(3),texto:'A los nueve años, las cartas y los encuentros afuera de una tienda de abarrotes.'},{titulo:'El mensaje de 2014',img:foto(10),texto:'Parecía ser tu prima. Eras tú, y en abril volvimos a encontrarnos.'},{titulo:'Nuestra familia',img:foto(16),texto:'Cristofer, Laura Isabel y Óscar: tres nombres que llenan nuestro corazón.'},{titulo:'Lo que quiero contigo',img:foto(24),texto:'Hacer equipo, cuidar nuestro hogar y seguir eligiéndonos.'}];
   Object.assign(c.final,{titulo:'Laura, esta carta es para ti',imagen:portada(1),sinopsis:'Desde las primeras cartas hasta la familia que hoy compartimos. Con amor, Julio César.',preguntas:['¿Qué recuerdas de nuestras primeras cartas?','¿Qué sentiste cuando volvimos a hablar en 2014?','¿Qué momento de nuestra familia guardas con más cariño?','¿Qué te gustaría que hiciéramos más seguido como pareja?','¿Qué sueño quieres que construyamos juntos?'],carta:()=>carta});
-  c.creditos=[['De',A],['Para',B],['Nuestra familia','Cristofer · Laura Isabel · Óscar'],['Nuestro comienzo','A los nueve años, entre cartas y ganas de vernos'],['Nuestro reencuentro','Abril de 2014'],['Boda civil','14 de febrero de 2023'],['Boda por la Iglesia','21 de noviembre'],['Banda sonora',tracks.map(x=>x.titulo).join(' · ')],['Fotografías','24 recuerdos proporcionados para esta historia'],['Ambiente','Paisajes simbólicos de Unsplash; clips de Peter Fowler y Pixabay en Pexels'],['','Desde aquellas cartas, contigo.']];
+  c.creditos=[['De',A],['Para',B],['Nuestra familia','Cristofer · Laura Isabel · Óscar'],['Nuestro comienzo','A los nueve años, entre cartas y ganas de vernos'],['Nuestro reencuentro','Abril de 2014'],['Boda civil','14 de febrero de 2023'],['Boda por la Iglesia','21 de noviembre'],['Banda sonora',tracks.map(x=>x.titulo).join(' · ')],['Fotografías e ilustraciones','Recuerdos e imágenes proporcionados para cada capítulo'],['Ambiente','Paisajes de Unsplash y Pexels; escenas simbólicas de discusión por Timur Weber y cottonbro studio (Pexels)'],['','Desde aquellas cartas, contigo.']];
   c.postCreditos={imagen:foto(1),etiqueta:'NUESTRA HISTORIA CONTINÚA',texto:'Laura, todavía me hace ilusión encontrarte.',anuncio:'Tenemos mucho por vivir.',subtitulo:'Más tiempo juntos, más cariño y más recuerdos en familia.',sorpresa:'Te amo. Hoy y en los capítulos que vienen. — Julio César ♡'};
   document.addEventListener('DOMContentLoaded',()=>{
+    if(document.body.dataset.page==='player' && ['0','1','2','3'].includes(new URLSearchParams(location.search).get('t'))) document.body.classList.add('relato-clasico');
     if(['player','splash','password','profiles'].includes(document.body.dataset.page))return;
     [['canciones.html','♫','Nuestras canciones','16px','#e50914'],['recuerdos.html','▣','Nuestros recuerdos','62px','#303030']].forEach(([href,icon,label,bottom,background])=>{
       const x=document.createElement('a');x.className='tdn-float';x.href=href;x.setAttribute('aria-label',label);x.innerHTML=`<b>${icon}</b><span>${label}</span>`;
