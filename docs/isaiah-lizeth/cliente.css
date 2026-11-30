@@ -1,0 +1,10 @@
+.home-hero .hero-bg img { object-position:center 35%; }
+.scene .media-wrap img,.scene .media-wrap video { object-fit:contain; background:#080808; }
+.thumb img,.ep-thumb img { object-position:center; }
+.games-page .games-grid.arcade-grid { grid-template-columns:repeat(auto-fit,minmax(220px,300px)); }
+[hidden] { display:none !important; }
+.subtitle { bottom:20%; font-family:Arial,sans-serif; font-weight:600; font-size:clamp(1.2rem,2.8vw,2rem); line-height:1.35; text-shadow:0 2px 5px #000,0 0 18px #000; }
+.player.controls-on .subtitle { bottom:29%; }
+@media(max-width:600px) { .home-hero .hero-bg img { content:url('assets/fotos/foto-10.webp'); object-position:center 30%; } }
+
+.recuerdos-page{max-width:1400px;margin:auto;padding:110px 5% 70px}.recuerdos-page h1{font-size:clamp(2.4rem,6vw,4.5rem);margin:.4em 0}.recuerdos-page p{font-size:1.05rem;line-height:1.6;color:#ddd}.recuerdos-page h2{margin:2em 0 1em}.recuerdos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}.recuerdos-grid img{width:100%;height:280px;object-fit:contain;background:#080808;border-radius:8px}.recuerdos-videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-bottom:35px}.recuerdos-videos figure{margin:0}.recuerdos-videos video{width:100%;height:390px;background:#080808;border-radius:8px}.recuerdos-videos figcaption{padding:10px 0;color:#ddd}@media(max-width:600px){.recuerdos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.recuerdos-grid img{height:230px}}
