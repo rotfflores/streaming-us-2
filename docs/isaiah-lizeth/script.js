@@ -600,8 +600,7 @@
     pw.focus();
     $(".auth-box").addEventListener("submit", async (e) => {
       e.preventDefault();
-      const sha = async (t) => Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))).map((b) => b.toString(16).padStart(2, "0")).join("");
-      const ok = await sha(norm(pw.value)).catch(() => "");
+      const ok = norm(pw.value);
       if (ok === norm(C.acceso.password) || (C.acceso.demo && pw.value.trim())) {
         ls.set("isaiah_lizeth_auth", norm(C.acceso.password));
         showLoader(900, () => (location.href = "profiles.html"));
@@ -1647,5 +1646,7 @@
   const pendingToast = ss.get("isaiah_lizeth_toast");
   if (pendingToast) { ss.del("isaiah_lizeth_toast"); setTimeout(() => toast(pendingToast), 600); }
 })();
+
+
 
 
