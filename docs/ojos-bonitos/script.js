@@ -1220,20 +1220,20 @@
       <div class="credits-ui"><button class="btn btn-gray" id="fast">Saltar créditos</button></div>
       <div class="post" id="post">
         <div class="post-bg">${media(pc.imagen, "", "post")}</div>
-        <div class="post-content">
+        <div class="proposal-layout"><figure class="proposal-portrait">${media(pc.imagen, "Nuestra bonita coincidencia", "proposal")}<figcaption>Mi bonita coincidencia</figcaption></figure><div class="post-content">
           <div class="post-label">${esc(pc.etiqueta)}</div>
           <p class="post-text" id="ptext"></p>
-          <div class="stamp" id="stamp">RENOVADA</div>
+          <div class="stamp proposal-heart" id="stamp" aria-hidden="true">♥</div>
           <h2>${esc(pc.anuncio)}</h2>
           <p class="sub">${esc(pc.subtitulo)}</p>
           <div class="surprise">
-            <button class="btn btn-red" id="sBtn">🎁 Ver sorpresa</button>
+            <button class="btn btn-red" id="sBtn">Un mensaje más ♡</button>
             <p class="surprise-text" id="sTxt">${esc(pc.sorpresa)}</p>
             <div class="actions" style="justify-content:center"><a class="btn btn-gray" href="index.html">Volver al inicio</a></div>
-          </div></div></div>`;
+          </div></div></div></div>`;
     renderLogos();
-    // Nuestra canción acompaña los créditos
-    const songSrc = C.media.temporadas?.[3];
+    // La canción principal acompaña esta propuesta
+    const songSrc = C.media.temporadas?.[0];
     if (songSrc && !Sound.muted) { const song = new Audio(songSrc); song.loop = true; song.volume = 0.7; song.play().catch(() => {}); }
     const roll = $("#roll"), H = roll.offsetHeight + innerHeight;
     let y = 0, speed = 48, last = 0, done = false;
@@ -1253,7 +1253,7 @@
       setTimeout(function type() {
         $("#ptext").textContent = txt.slice(0, ++i);
         if (i < txt.length) setTimeout(type, 55);
-        else setTimeout(() => { $("#stamp").classList.add("in"); Sound.tadum(); setTimeout(() => p.classList.add("stage2"), 1300); }, 700);
+        else setTimeout(() => { $("#stamp").classList.add("in"); Sound.chime(); setTimeout(() => p.classList.add("stage2"), 1300); }, 700);
       }, 1400);
       $("#sBtn").onclick = (e) => { e.currentTarget.remove(); $("#sTxt").style.display = "block"; Sound.chime(); };
     }

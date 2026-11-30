@@ -87,6 +87,6 @@ window.TDN = (() => {
       'Este regalo se queda aquí para ti. Vuelve cada vez que quieras escuchar estas canciones o recibir otra vez este abrazo en palabras. Ojos bonitos, te quiero muchísimo.',
       'Con todo mi amor.'] .join('\n\n')},
     creditos:[...creditos,['Banda sonora',Object.values(temas).join(' · ')],['Fotografías y videos','Material proporcionado para este regalo'],['Escenas ilustrativas','Paisajes de Pexels · Brett Sayles, Pixabay y Peter Fowler. Fuentes documentadas en el pedido.']],
-    postCreditos:{imagen:foto(4),etiqueta:'ESCENA POST-CRÉDITOS',texto:'Ojos bonitos, después de la última canción todavía queda algo por decirte: te quiero muchísimo. 🐥❤️',anuncio:'Lo más bonito sigue',subtitulo:'Tú, yo y todo lo que queramos construir.',sorpresa:'Otro abrazo para cuando vuelvas.'}
+    postCreditos:{imagen:foto(1),etiqueta:'UN NUEVO CAPÍTULO CONTIGO',texto:'Ojos bonitos, mi coincidencia favorita eres tú.',anuncio:'¿Quieres ser mi novia?',subtitulo:'Quiero seguir conociéndote, cuidarte con cariño y descubrir todo lo bonito que podemos vivir juntos.',sorpresa:'Que este sea el comienzo de muchos momentos bonitos, de tu mano. ♥'}
   };
 })();
