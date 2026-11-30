@@ -73,7 +73,7 @@ html { scroll-padding-top: var(--nav-h); }
 .scene-source { z-index: 2; }
 
 /* Una propuesta al terminar los créditos, independiente de la carta. */
-.credits-page .post { overflow-y: auto; background: #190c14; }
+.credits-page .post { overflow-x: hidden; overflow-y: auto; background: #190c14; }
 .credits-page .post .post-bg { opacity: .2; filter: blur(12px); }
 .credits-page .post::before {
   content: ""; position: fixed; inset: 0; pointer-events: none;
