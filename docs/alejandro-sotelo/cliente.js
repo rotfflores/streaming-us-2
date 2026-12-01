@@ -50,14 +50,14 @@ Quien te ama con toda el alma. ❤️`;
       ph(1,'Me siento orgullosa','de ser tuya.'),
       pa('cielo','Gracias por elegirme','y por quedarte conmigo.'),
       ph(2,'Te elegiría una y mil veces más,','mi amor.')]),
-    film(2,'Mi casa eres tú',1,2,'Mi hogar no es un lugar: son tus brazos.',[
+    film(2,'Mi casa eres tú',1,3,'Mi hogar no es un lugar: son tus brazos.',[
       av('olas','Cuando pienso en la palabra hogar…'),
       ph(1,'No pienso en paredes.','Pienso en ti.'),
       pa('atardecer','En tus brazos, en tu voz,','en la calma que siento a tu lado.'),
       ph(2,'Contigo descanso.','Contigo me siento segura.'),
       pa('mar','No importa dónde estemos,','si estoy contigo, estoy en casa.'),
       ph(1,'Mi casa eres tú,','Alejandro.')]),
-    film(3,'Te cuido, me cuidas',2,2,'El amor que se demuestra en los detalles de cada día.',[
+    film(3,'Te cuido, me cuidas',2,4,'El amor que se demuestra en los detalles de cada día.',[
       ph(2,'Amarte también es cuidarte.'),
       pa('cielo','Quiero consentirte, escucharte','y llenarte de amor todos los días.'),
       ph(1,'Quiero celebrar tus logros','y sostenerte en los días difíciles.'),
