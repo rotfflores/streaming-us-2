@@ -115,12 +115,12 @@ window.TDN = (function () {
         descripcion: "Todo lo que tu esposo quiere decirte hoy.",
         escenas: [
           V("titulo", "Hola, amor mío.", "Hoy te deseo un cumpleaños lleno de amor y alegría,", "pero sobre todo", "de muchas bendiciones."),
-          Fv("p06", "Hoy cumples un año más de vida,", "hoy cumples un año más siendo la alegría", "de todos aquellos que te queremos,", "pero sobre todo la alegría mía y de mis hijos."),
-          Fv("p07", "Gracias por tanto, mi niña hermosa,", "gracias por la familia que me diste", "y por darme la dicha", "de ser tu compañero de vida."),
-          V("guerrera", "No sabes lo orgulloso que estoy de ti", "y de todas y cada una de las cosas que has conseguido,", "sobre todo por la gran guerrera que hay dentro de ti", "y de ese bonito corazón."),
-          Fv("p03", "Que Dios te siga llenando de sabiduría,", "de trabajo y mucha salud,", "que este año sea un nuevo aprendizaje", "y que esté lleno de muchas nuevas y bonitas experiencias."),
-          V("levantarte", "Sé que fue un año complicado, con altas y bajas, con buenas y malas,", "pero lo importante es que siempre supiste cómo levantarte", "y siempre has sabido salir adelante sola,", "y eso te define como mi mujer."),
-          V("nina", "Que todas y cada una de las cosas que aprendiste en este año viejo", "hayan servido para sanar, para aprender", "y alimentar a la pequeña niña que siempre va a vivir en ti,", "esa niña chiquitita de la que yo me enamoré hace 7 años."),
+          Fv("c5", "Hoy cumples un año más de vida,", "hoy cumples un año más siendo la alegría", "de todos aquellos que te queremos,", "pero sobre todo la alegría mía y de mis hijos."),
+          Fv("c1", "Gracias por tanto, mi niña hermosa,", "gracias por la familia que me diste", "y por darme la dicha", "de ser tu compañero de vida."),
+          Fv("c3", "No sabes lo orgulloso que estoy de ti", "y de todas y cada una de las cosas que has conseguido,", "sobre todo por la gran guerrera que hay dentro de ti", "y de ese bonito corazón."),
+          Fv("c2", "Que Dios te siga llenando de sabiduría,", "de trabajo y mucha salud,", "que este año sea un nuevo aprendizaje", "y que esté lleno de muchas nuevas y bonitas experiencias."),
+          Fv("c4", "Sé que fue un año complicado, con altas y bajas, con buenas y malas,", "pero lo importante es que siempre supiste cómo levantarte", "y siempre has sabido salir adelante sola,", "y eso te define como mi mujer."),
+          Fv("c6", "Que todas y cada una de las cosas que aprendiste en este año viejo", "hayan servido para sanar, para aprender", "y alimentar a la pequeña niña que siempre va a vivir en ti,", "esa niña chiquitita de la que yo me enamoré hace 7 años."),
           Fv("p11", "Y hoy, hace 25 años, estabas en una pancita dando vueltas,", "porque siempre has sido una cabrona.", "Cómo me hubiera encantado ver cómo ya venías con esa carita hermosa", "de la que hoy estoy totalmente loco enamorado,"),
           Fv("p16", "con esos ojazos color café que mis 2 hijos heredaron de su hermosa madre.", "Qué bendición de Dios fue que te cruzaras en mi camino", "para escribir una historia sin final,", "cuento tras cuento sin terminar."),
           Fv("p09", "Sabes bien que palabras y más palabras nunca van a definir lo mucho que te amo, mi amor,", "lo mucho que te necesito conmigo hoy, mañana y siempre.", "En esta vida y en la siguiente", "seguirás siendo tú. ❤")
@@ -167,7 +167,7 @@ window.TDN = (function () {
           Fv("p10", "Este año tuvo altas y bajas,", "y aun así nunca te rendiste."),
           V("olas", "Que todo lo que aprendiste", "te sirva para sanar."),
           Fv("p13", "Siempre has sabido salir adelante.", "Eso te hace mi guerrera."),
-          V("c-n60", "Que este año esté lleno", "de nuevas y bonitas experiencias."),
+          Fv("p06", "Que este año esté lleno", "de nuevas y bonitas experiencias."),
           V("esc03", "De risas, de planes", "y de momentos bonitos."),
           V("pastel", "Pide un deseo, mi amor.", "Hoy todo es para ti. 🎂")
         ],
@@ -218,12 +218,16 @@ window.TDN = (function () {
           recompensa: "Cupón: una noche de película, tú escoges cuál 🍿"
         },
         {
-          titulo: "Nuestra Familia", duracion: 70,
-          descripcion: "Lo más bonito que hemos construido.",
+          titulo: "Nuestra Familia", duracion: 98,
+          descripcion: "Lo más bonito que hemos construido: nuestros hijos.",
           escenas: [
             V("familia", "Lo más bonito", "que hemos hecho juntos."),
-            Fv("p07", "Nuestros dos hijos,", "con tus mismos ojazos."),
-            V("n73", "Tú los cuidas,", "tú los llenas de amor."),
+            Fv("h1", "Nuestros dos hijos,", "nuestra mayor bendición."),
+            Fv("h3", "Nuestros niños,", "nuestro tesoro más grande."),
+            Fv("h4", "Con esos ojazos color café", "que heredaron de su hermosa madre."),
+            Fv("h2", "Tú los cuidas,", "tú los llenas de amor."),
+            Fv("h5", "Nuestros dos diablitos,", "la alegría de la casa. 😈"),
+            Fv("h6", "Cada día con ellos", "es un regalo."),
             Fv("p14", "Y nosotros te cuidamos", "a ti."),
             V("hijos", "Tus hijos y tu esposo", "te amamos con todo el corazón.")
           ],
