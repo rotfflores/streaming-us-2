@@ -1,7 +1,7 @@
 /* =====================================================================
-   TEMPORADAS DE NOSOTROS — Para Gibram
+   TEMPORADAS DE NOSOTROS — Para Gibran
    Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
-   Envía: no se dio (se usa "Quien te ama"). Recibe: Gibram. Aniversario: no aplica.
+   Envía: no se dio (se usa "Quien te ama"). Recibe: Gibran. Aniversario: no aplica.
    Historia (tal cual, en la película 1): "Tantos recuerdos y cosas bonitas que pasamos,
    que sea más fuerte nuestro amor. Te amo como a nadie y eres el amor de mi vida."
    El resto sale de sus fotos y videos (alberca, fiestas, salidas, familia, el dibujito de
@@ -15,7 +15,7 @@ window.TDN = (function () {
   /* 1. DATOS */
   const P = {
     nombreA: "Quien te ama",
-    nombreB: "Gibram",
+    nombreB: "Gibran",
     apodos: ["mi amor"],
     fechaInicio: "",
     aniosManual: 1,
@@ -29,7 +29,7 @@ window.TDN = (function () {
     culpableAnecdota: 0,
     gustosB: ["Tu sonrisa", "Tus abrazos", "Tus caras chistosas"],
     suenos: ["Seguir creando recuerdos juntos", "Viajar de tu mano", "Construir un hogar contigo"],
-    mensajeFinal: "Tantos recuerdos y cosas bonitas que pasamos… y los que nos faltan. Te amo como a nadie, Gibram. Eres el amor de mi vida. ❤"
+    mensajeFinal: "Tantos recuerdos y cosas bonitas que pasamos… y los que nos faltan. Te amo como a nadie, Gibran. Eres el amor de mi vida. ❤"
   };
   P.anioInicio = 2026;
   P.anios = P.aniosManual || 1;
@@ -40,7 +40,7 @@ window.TDN = (function () {
   const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
   const F = {
     hero: "assets/fotos/hero.webp?v=1",
-    perfilB: fo("perfil-gibram"),
+    perfilB: fo("perfil-gibran"),
     perfilPareja: fo("perfil-pareja"),
     // t0..t5 también son las cartas del memorama de fotos
     t0: fo("p02"), t1: fo("p18"), t2: fo("p05"),
@@ -49,7 +49,7 @@ window.TDN = (function () {
     final: fo("p03"),
     puzzle: fo("p02"),
     puzzle2: "",
-    postCreditos: "assets/video/v/teamo.webp?v=1"
+    postCreditos: "assets/video/v/teamo.webp?v=2"
   };
 
   /* 3. AUDIO / VIDEO (cada canción empieza poco antes de su clímax) */
@@ -70,7 +70,7 @@ window.TDN = (function () {
       "Te Vi Venir · Sin Bandera"
     ],
     musica: "",
-    videoFinal: "assets/video/v/continuara.mp4?v=1",
+    videoFinal: "assets/video/v/continuara.mp4?v=2",
     audioRemitente: ""
   };
 
@@ -96,12 +96,12 @@ window.TDN = (function () {
               `4 películas y 1 serie originales para ${P.nombreB}.`,
     estrenoTexto: `4 películas y 1 serie originales, solo para ti`,
     generos: ["Romance", "Recuerdos bonitos", "Basada en una historia real"],
-    filaRecomendada: "Para Gibram, el amor de mi vida"
+    filaRecomendada: "Para Gibran, el amor de mi vida"
   };
 
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación o clip vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/v/
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=2", poster: "assets/video/v/" + n + ".webp?v=2", texto: t });
   const Fv = (n, ...t) => ({ img: "assets/fotos/v/" + n + ".webp?v=1", texto: t });
   const son = (i) => ({ musica: M.temporadas[i], cancion: M.canciones[i] });
   const cred = (...extra) => [["Protagonizada por", `${P.nombreB} y yo`], ...extra, ["Dirección", "El amor que te tengo"]];
@@ -171,7 +171,7 @@ window.TDN = (function () {
           Fv("p15", "Gracias por abrazarme así,", "como si nada más importara."),
           Fv("p12", "Gracias por las salidas,", "las risas y la paciencia."),
           Fv("p07", "Gracias por elegirme", "todos los días."),
-          Fv("p03", "Gracias por llegar a mi vida, Gibram.", "Eres mi regalo más bonito. 🙏")
+          Fv("p03", "Gracias por llegar a mi vida, Gibran.", "Eres mi regalo más bonito. 🙏")
         ],
         recompensa: "Cupón: un día entero de consentirte, tú mandas 👑"
       }]
@@ -239,7 +239,7 @@ window.TDN = (function () {
             V("comonadie", "Te amo", "como a nadie."),
             Fv("p15", "Eres el amor", "de mi vida."),
             V("continuara", "Esta historia continúa…", ""),
-            V("teamo", "Te amo, Gibram. ✨", "Ahora te toca a ti: ve a El Final. ❤")
+            V("teamo", "Te amo, Gibran. ✨", "Ahora te toca a ti: ve a El Final. ❤")
           ],
           recompensa: "Ya puedes ver: EL FINAL 🔴"
         }
@@ -249,10 +249,10 @@ window.TDN = (function () {
 
   /* 6. DETRÁS DE CÁMARAS */
   const extras = [
-    { titulo: "Casting", img: fo("p03"), texto: "El papel principal siempre fue tuyo, Gibram." },
+    { titulo: "Casting", img: fo("p03"), texto: "El papel principal siempre fue tuyo, Gibran." },
     { titulo: "Locaciones", img: fo("p04"), texto: "La alberca, las fiestas, las salidas: todos los lugares donde fuimos felices." },
     { titulo: "Banda sonora", img: fo("p21"), texto: M.canciones.join(" · ") },
-    { titulo: "Escenas eliminadas", img: "assets/video/v/pollitos.webp?v=1", texto: "Los pollitos nalgones merecen su propia película. Próximamente. 🐣" }
+    { titulo: "Escenas eliminadas", img: "assets/video/v/pollitos.webp?v=2", texto: "Los pollitos nalgones merecen su propia película. Próximamente. 🐣" }
   ];
 
   /* 7. TEMPORADA FINAL */
@@ -268,7 +268,7 @@ window.TDN = (function () {
       "Escribe algo que nunca me hayas dicho."
     ],
     carta: (r) =>
-`Para Gibram, el amor de mi vida:
+`Para Gibran, el amor de mi vida:
 
 Llegaste al final del catálogo, pero no de nuestra historia.
 
@@ -289,7 +289,7 @@ ${P.nombreA}`
   /* 8. CRÉDITOS Y POST-CRÉDITOS */
   const creditos = [
     ["Una producción original de", P.nombreA],
-    ["Protagonizada por", "Gibram, el amor de mi vida"],
+    ["Protagonizada por", "Gibran, el amor de mi vida"],
     ["Dirección", "El amor que te tengo"],
     ["Guion", "Tantos recuerdos y cosas bonitas que pasamos"],
     ["Banda sonora", M.canciones.join(" · ")],
@@ -297,9 +297,9 @@ ${P.nombreA}`
     ["Efectos especiales", "Tu sonrisa"],
     ["Mascotas oficiales", "Los pollitos nalgones 🐣"],
     ["Dobles de riesgo", "Ninguno. Todo lo que siento es real."],
-    ["Agradecimientos especiales", "A ti, Gibram, por llegar a mi vida"],
+    ["Agradecimientos especiales", "A ti, Gibran, por llegar a mi vida"],
     ["", "Ningún corazón fue dañado durante la filmación de estas películas y series."],
-    ["", `© ${new Date().getFullYear()} Para Gibram. Todos los derechos reservados (para nosotros).`]
+    ["", `© ${new Date().getFullYear()} Para Gibran. Todos los derechos reservados (para nosotros).`]
   ];
 
   const postCreditos = {
@@ -308,7 +308,7 @@ ${P.nombreA}`
     texto: "Esta historia acaba de ser renovada… para siempre.",
     anuncio: "Nueva temporada",
     subtitulo: "Próximamente: más recuerdos, más viajes y muchos abrazos más. ✨",
-    sorpresa: "Te amo como a nadie, Gibram ❤"
+    sorpresa: "Te amo como a nadie, Gibran ❤"
   };
 
   // Paquete de $79: solo el memorama de fotos en Juegos
