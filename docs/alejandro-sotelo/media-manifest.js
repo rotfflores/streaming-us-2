@@ -1,0 +1,1 @@
+window.CLIENT_MEDIA={"fotos": [{"ruta": "assets/fotos/foto-01.webp", "original": "WhatsApp Image 2026-11-30 at 5.49.35 PM (1).jpeg"}, {"ruta": "assets/fotos/foto-02.webp", "original": "WhatsApp Image 2026-11-30 at 5.49.35 PM.jpeg"}], "videos": []};
