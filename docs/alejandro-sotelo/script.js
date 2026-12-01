@@ -868,6 +868,13 @@
     const musicSrc = ep.musica || ep.season.musica || C.media.musica;
     const music = musicSrc ? new Audio(musicSrc) : null;
     if (music) { music.loop = true; music.preload = "auto"; }
+    // Desbloqueo de audio en celulares: el primer toque habilita la música aunque el capítulo haya arrancado solo.
+    const unlockMusic = () => {
+      if (!music || !music.paused) return;
+      music.muted = true;
+      music.play().then(() => { if (!(playing && t >= INTRO)) music.pause(); music.muted = false; }).catch(() => { music.muted = false; });
+    };
+    ["pointerup", "touchend", "click", "keydown"].forEach((ev) => addEventListener(ev, unlockMusic, { capture: true, passive: true }));
     const applyVol = () => {
       const v = Sound.muted ? 0 : vol;
       if (music) music.volume = v;
@@ -886,7 +893,7 @@
       if (ended) return;
       playing = true; playBtn.innerHTML = I.pause;
       if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
+      if (t >= INTRO) music?.play().catch(() => {}); else unlockMusic();
       const v = $(".scene.on video"); v?.play().catch(() => {});
       flash(I.play); poke();
     }
