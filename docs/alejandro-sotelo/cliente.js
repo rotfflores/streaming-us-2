@@ -1,4 +1,4 @@
-/* Dedicatoria exclusiva para Alejandro Sotelo. */
+/* Declaración de amor para Alejandro Sotelo. */
 (() => {
   const c=window.TDN, tracks=window.CLIENT_TRACKS;
   const foto=n=>`assets/fotos/foto-${String(n).padStart(2,'0')}.webp`;
@@ -6,104 +6,104 @@
   const ph=(n,...texto)=>({img:foto(n),texto});
   const pa=(n,...texto)=>({img:`assets/ambiente/${n}.webp`,texto});
   const av=(n,...texto)=>({img:`assets/ambiente/${n}.mp4`,poster:`assets/ambiente/${n}-poster.webp`,texto});
-  const carta=`Mi querido Alejandro:
+  const carta=`Mi amor, mi Alejandro:
 
-Quiero que sepas que tienes un lugar muy bonito en mis pensamientos. Me encanta tu manera de ser, esa forma tan tuya de hacerme sonreír y de despertar en mí sentimientos tan lindos. No sé cómo lo haces, pero tienes algo que me encanta.
+Hoy no quiero guardarme nada. Quiero declararte todo mi amor, sin medias palabras y sin miedo, porque tú eres mi razón de ser.
 
-Me gusta tenerte en mi vida, pensarte y sentir esa cosita bonita en el corazón cuando apareces. A veces faltan palabras para explicar lo que alguien nos hace sentir; por eso hoy quise regalarte un espacio lleno de las cosas que quiero decirte.
+Eres mi esposo, mi casa y mi todo. Cuando pienso en la palabra hogar no pienso en paredes ni en un lugar: pienso en ti. En tus brazos, en tu voz, en la calma que siento cuando estás a mi lado. Contigo descanso, contigo me siento segura, contigo estoy en casa.
 
-Nunca dudes de lo especial que eres para mí. No sé si te lo digo lo suficiente, pero eres alguien a quien quiero cuidar, consentir y llenar de cariño. Quiero que mis palabras también se vuelvan detalles: escucharte con atención, preguntarte cómo estás y hacerte sentir acompañado.
+Me encanta tu manera de ser, esa forma tan tuya de hacerme sonreír y de despertar en mí el amor más bonito que he sentido. No sé cómo lo haces, pero cada día me enamoras otra vez.
 
-Gracias por tu manera de ser y por las sonrisas que despiertas en mí. Gracias por ocupar ese rincón de mis pensamientos al que siempre me gusta volver. Me alegra poder sentir algo tan bonito por ti y encontrar una manera de compartirlo contigo.
+Gracias por elegirme, por caminar a mi lado y por ser el hombre con el que comparto mi vida. Gracias por cada abrazo, por cada palabra, por cada día que construimos juntos. Todo lo que soy y todo lo que sueño tiene tu nombre.
 
-Si pudiera pedir un deseo ahora mismo, sería tenerte cerquita, abrazarte fuerte y recordarte lo mucho que significas para mí. Quisiera que ese abrazo dijera todo lo que a veces se queda dando vueltas en mi corazón.
+Nunca dudes de lo que significas para mí. No sé si te lo digo lo suficiente, así que hoy te lo digo con todo el corazón: te amo. Te amo como esposa, como compañera y como la mujer que eligió quedarse contigo para siempre.
 
-También hay cosas que deseo para lo que viene: hacer tiempo para estar cerca, conocerte cada día un poquito más y encontrar detalles sencillos que nos hagan sonreír. Me gustaría escuchar tus metas, celebrar tus avances y acompañarte con cariño en lo que sea importante para ti.
+Quiero seguir cuidándote, consintiéndote y llenándote de amor. Quiero escucharte, celebrar tus logros y sostenerte en los días difíciles. Quiero que cuando llegues a casa sepas que aquí está alguien que te ama con todo lo que es.
 
-No necesito adivinar el futuro para saber lo que quiero ofrecerte hoy: atención, ternura, respeto y muchas ganas de cuidarte. Que cuando pienses en estas palabras recuerdes que hay alguien que sonríe por ti y que desea verte bien.
+Si pudiera pedir un deseo, sería este: que cada día de mi vida siga empezando y terminando contigo. Porque sin ti nada tendría sentido, y contigo todo lo tiene.
 
-Te quiero muchísimo, Alejandro Sotelo. Mi vida eres tú.
+Eres mi esposo, mi casa, mi razón de ser y mi todo. Te amo con toda mi alma, Alejandro Sotelo. Mi vida eres tú.
 
-Con todo mi cariño. ❤️`;
-  Object.assign(c.pareja,{nombreA:'Alguien que te quiere',nombreB:'Alejandro Sotelo',apodos:['Con cariño','Alejandro'],apodo:'Alejandro',fechaInicio:'',anioInicio:null,anios:null,aniosManual:0,fechaCodigo:'',ciudad:'Un lugar en mi corazón',primeraCita:'',cancion:tracks[0].titulo,artista:'Río Roma',viajes:[],dificiles:[],anecdota:'Tu manera de hacerme sonreír',culpableAnecdota:2,gustosB:[],suenos:['Tenerte cerquita','Cuidarte con detalles','Compartir más momentos contigo'],mensajeFinal:carta});
+Tu esposa, que te ama. ❤️`;
+  Object.assign(c.pareja,{nombreA:'Tu esposa',nombreB:'Alejandro Sotelo',apodos:['Mi esposo','Mi amor'],apodo:'Mi amor',fechaInicio:'',anioInicio:null,anios:null,aniosManual:0,fechaCodigo:'',ciudad:'Nuestro hogar',primeraCita:'',cancion:tracks[0].titulo,artista:'Río Roma',viajes:[],dificiles:[],anecdota:'Tu manera de hacerme sonreír',culpableAnecdota:2,gustosB:[],suenos:['Envejecer a tu lado','Seguir construyendo nuestro hogar','Amarte cada día de mi vida'],mensajeFinal:carta});
   Object.assign(c.fotos,{hero:portada(1),perfilB:foto(2),perfilPareja:foto(1),t0:foto(1),t1:foto(2),t2:foto(1),t3:foto(2),t4:foto(1),t5:foto(2),t6:foto(1),t7:foto(2),final:portada(1),puzzle:foto(2),puzzle2:foto(1),postCreditos:foto(2)});
   Object.assign(c.media,{intro:'assets/audio/intro.mp3',temporadas:tracks.map(t=>t.src),canciones:tracks.map(t=>t.titulo),musica:'',videoFinal:'',audioRemitente:''});
   Object.assign(c.acceso,{demo:false,password:'a9010fd21a93c687b3c4c506313993b5a2ade87b719d09792b120a27b852f749',pistaPassword:'Tu primer nombre, en minúsculas.',estreno:''});
   Object.assign(c.notificacion,{whatsapp:'523322471906',email:'',endpoint:''});
-  Object.assign(c.sitio,{url:'https://streaming-us-2.rotfstudio.com/alejandro-sotelo/',coincidencia:100,clasificacion:'TP',clasificacionTexto:'Una dedicatoria para ti',heroTag:'UNA HISTORIA PARA ALEJANDRO',heroTop:'Tienes un lugar muy bonito en mi corazón',titulo:'Qué bonito que seas tú',sinopsis:'Alejandro Sotelo: tu manera de ser, la sonrisa que despiertas en mí y ese deseo de tenerte cerquita. Ocho películas y dos series para recordarte cuánto te quiero, agradecer tu presencia y soñar con lo que podemos compartir.',generos:['Romance','Cariño','Para ti'],filaRecomendada:'Cada palabra lleva tu nombre'});
-  const quiz={tipo:'quiz',titulo:'Un deseo para ti',pregunta:'¿Cuál es el deseo que te dedico en esta historia?',opciones:['Tenerte cerquita y abrazarte fuerte','Un viaje que ya hicimos','Una fecha de aniversario'],correcta:0,ok:'Tenerte cerquita y recordarte lo especial que eres para mí.'};
-  const puzzle={tipo:'puzzle',titulo:'Esa persona especial',imagen:foto(2),ok:'Alejandro, qué bonito que seas tú.'};
-  const memory={tipo:'memory',titulo:'Pequeñas formas de quererte',pares:[foto(1),foto(2),'❤️','🤗','✨','💌'],ok:'Sonrisas, abrazos y cariño: pequeños detalles con mucho significado.'};
-  const film=(num,titulo,n,track,sinopsis,escenas,interaccion=null)=>({num,tipo:'pelicula',titulo,anio:2026,clasificacion:'TP',imagen:portada(n),musica:tracks[track].src,cancion:tracks[track].titulo,top10:num<3,sinopsis,creditos:[['Para','Alejandro Sotelo'],['Dedicatoria','Con todo mi cariño'],['Música',tracks[track].titulo]],episodios:[{titulo,duracion:74,descripcion:sinopsis,escenas,interaccion,recompensa:''}]});
+  Object.assign(c.sitio,{url:'https://streaming-us-2.rotfstudio.com/alejandro-sotelo/',coincidencia:100,clasificacion:'TP',clasificacionTexto:'Una declaración de amor',heroTag:'PARA MI ESPOSO',heroTop:'Mi esposo, mi casa, mi todo',titulo:'Mi razón de ser',sinopsis:'Alejandro Sotelo: mi esposo, mi hogar y mi todo. Ocho películas y dos series para declararte todo mi amor y recordarte que tú eres mi razón de ser.',generos:['Romance','Amor eterno','Para mi esposo'],filaRecomendada:'Todo mi amor lleva tu nombre'});
+  const quiz={tipo:'quiz',titulo:'Mi razón de ser',pregunta:'¿Qué eres tú para mí?',opciones:['Mi esposo, mi casa y mi todo','Un buen amigo','Alguien especial, nada más'],correcta:0,ok:'Eres mi esposo, mi casa, mi todo y mi razón de ser.'};
+  const puzzle={tipo:'puzzle',titulo:'El hombre de mi vida',imagen:foto(2),ok:'Pieza por pieza, todo en mi vida encaja contigo.'};
+  const memory={tipo:'memory',titulo:'Todo lo que eres para mí',pares:[foto(1),foto(2),'❤️','🏡','💍','💌'],ok:'Mi amor, mi hogar, mi esposo: todo eres tú.'};
+  const film=(num,titulo,n,track,sinopsis,escenas,interaccion=null)=>({num,tipo:'pelicula',titulo,anio:2026,clasificacion:'TP',imagen:portada(n),musica:tracks[track].src,cancion:tracks[track].titulo,top10:num<3,sinopsis,creditos:[['Para','Mi esposo, Alejandro Sotelo'],['De','Tu esposa, que te ama'],['Música',tracks[track].titulo]],episodios:[{titulo,duracion:74,descripcion:sinopsis,escenas,interaccion,recompensa:''}]});
   const peliculas=[
-    film(0,'Qué bonito que seas tú',1,0,'Hay algo en tu manera de ser que despierta en mí sentimientos muy lindos.',[
-      pa('cielo','Hay personas que se vuelven','un pensamiento muy bonito.'),
-      ph(1,'Alejandro, tú tienes ese lugar','en mi vida y en mi corazón.'),
-      av('olas','Me encanta tu manera de ser,','esa forma tan tuya de hacerme sonreír.'),
-      ph(2,'No sé cómo lo haces,','pero tienes algo que me encanta.'),
-      pa('atardecer','Quise encontrar una forma de decirte','todo lo que despiertas en mí.'),
-      ph(1,'Y esta historia empieza con eso:','qué bonito que seas tú.')],quiz),
-    film(1,'Cuando apareces',2,1,'Pensarte, sonreír por ti y sentir esa cosita bonita en el corazón.',[
-      pa('mar','A veces basta un pensamiento','para que cambie mi día.'),
-      ph(2,'Pensarte y sonreír','se me hacen cosas muy cercanas.'),
-      av('atardecer','Me encanta sentir esa cosita bonita','en el corazón cuando apareces.'),
-      ph(1,'Tu manera de ser tiene algo','que me invita a seguir conociéndote.'),
-      pa('cielo','Quiero que sepas lo lindo','que es tenerte en mi vida.'),
-      ph(2,'Alejandro, me alegra mucho','que mis pensamientos te encuentren.')]),
-    film(2,'Un abrazo pendiente',1,2,'Si pudiera pedir un deseo ahora mismo, sería tenerte cerquita.',[
-      av('olas','Si pudiera pedir un deseo','ahora mismo…'),
-      ph(1,'Sería tenerte cerquita.','Abrazarte fuerte.'),
-      pa('atardecer','Dejar que un abrazo diga','lo que a veces no sé explicar.'),
-      ph(2,'Recordarte, sin prisa,','lo especial que eres para mí.'),
-      pa('mar','Mientras llega ese momento,','te dejo estas palabras de cariño.'),
-      ph(1,'Para que las sientas cerquita','cada vez que quieras volver.')]),
-    film(3,'El cariño también se cuida',2,2,'Los detalles que deseo regalarte para que sepas cuánto me importas.',[
-      ph(2,'No sé si te lo digo','lo suficiente.'),
-      pa('cielo','Pero eres alguien a quien quiero','cuidar, consentir y llenar de cariño.'),
-      ph(1,'Quiero escucharte con atención','y saber cómo estuvo tu día.'),
-      av('atardecer','Tener detalles contigo','sin esperar una ocasión especial.'),
-      pa('mar','Que mis palabras se conviertan','en una forma bonita de acompañarte.'),
-      ph(2,'Porque eres importante para mí,','Alejandro. Muchísimo.')],puzzle),
-    film(4,'Gracias por tu manera de ser',1,0,'Una pausa para agradecer las sonrisas y los sentimientos que despiertas.',[
+    film(0,'Mi razón de ser',1,0,'Hoy te declaro todo mi amor: tú eres mi razón de ser.',[
+      pa('cielo','Hoy no quiero guardarme nada.','Hoy quiero declararte todo mi amor.'),
+      ph(1,'Alejandro, tú eres','mi razón de ser.'),
+      av('olas','Eres lo primero en lo que pienso','y lo último antes de dormir.'),
+      ph(2,'Todo lo que soy','encuentra sentido contigo.'),
+      pa('atardecer','No hay palabras suficientes','para todo lo que siento por ti.'),
+      ph(1,'Pero hoy lo digo sin miedo:','te amo con toda mi alma.')],quiz),
+    film(1,'Mi esposo',2,1,'El hombre que elegí, el que me elige cada día y el que amo con todo el corazón.',[
+      pa('mar','De todas las decisiones de mi vida,','elegirte fue la más bonita.'),
+      ph(2,'Eres mi esposo,','mi compañero, mi persona favorita.'),
+      av('atardecer','Me encanta caminar a tu lado','y saber que somos un equipo.'),
+      ph(1,'Me siento orgullosa','de ser tu esposa.'),
+      pa('cielo','Gracias por elegirme','y por quedarte conmigo.'),
+      ph(2,'Te elegiría una y mil veces más,','mi amor.')]),
+    film(2,'Mi casa eres tú',1,2,'Mi hogar no es un lugar: son tus brazos.',[
+      av('olas','Cuando pienso en la palabra hogar…'),
+      ph(1,'No pienso en paredes.','Pienso en ti.'),
+      pa('atardecer','En tus brazos, en tu voz,','en la calma que siento a tu lado.'),
+      ph(2,'Contigo descanso.','Contigo me siento segura.'),
+      pa('mar','No importa dónde estemos,','si estoy contigo, estoy en casa.'),
+      ph(1,'Mi casa eres tú,','Alejandro.')]),
+    film(3,'Te cuido, me cuidas',2,2,'El amor que se demuestra en los detalles de cada día.',[
+      ph(2,'Amarte también es cuidarte.'),
+      pa('cielo','Quiero consentirte, escucharte','y llenarte de amor todos los días.'),
+      ph(1,'Quiero celebrar tus logros','y sostenerte en los días difíciles.'),
+      av('atardecer','Que cuando llegues a casa','sepas que aquí te espera mi amor.'),
+      pa('mar','Porque lo que es importante para ti','es importante para mí.'),
+      ph(2,'Siempre voy a estar para ti,','mi esposo.')],puzzle),
+    film(4,'Gracias por existir',1,0,'Una pausa para agradecerte todo lo que eres y todo lo que me das.',[
       pa('atardecer','Hoy quiero detenerme','en una palabra: gracias.'),
-      ph(1,'Gracias por esa forma tan tuya','de despertar una sonrisa en mí.'),
-      ph(2,'Por ser alguien a quien','me hace ilusión pensar.'),
-      av('olas','Por darle a mis pensamientos','un lugar bonito al que volver.'),
-      pa('cielo','Quiero que sepas que valoro','lo que tu presencia me hace sentir.'),
-      ph(1,'Qué alegría tenerte en mi vida.','Gracias por ser tú.')]),
-    film(5,'Mi pensamiento favorito',2,1,'Hay palabras que nacen de pensarte y terminan convertidas en una dedicatoria.',[
-      ph(2,'Entre los pensamientos del día,','hay uno que lleva tu nombre.'),
-      pa('mar','Aparece una sonrisa','y sé que estoy pensando en ti.'),
-      ph(1,'Me gusta esta emoción bonita','de tener algo que decirte.'),
-      av('atardecer','Volver a estas palabras','es volver a lo que siento.'),
-      pa('cielo','Quiero que nunca dudes','de lo especial que eres para mí.'),
-      ph(2,'Alejandro Sotelo,','te quiero muchísimo.')],memory),
-    film(6,'Lo que deseo contigo',1,0,'Tiempo, cercanía y pequeños planes que me gustaría compartir contigo.',[
-      pa('cielo','Cuando pienso en lo que viene,','me ilusionan las cosas sencillas.'),
-      ph(1,'Encontrar tiempo para vernos','y conversar sin tanta prisa.'),
-      av('olas','Compartir una canción, una caminata,','un momento que nos haga sonreír.'),
-      ph(2,'Escuchar tus metas','y celebrar lo que vayas logrando.'),
-      pa('atardecer','Conocerte un poquito más','y cuidar este cariño con respeto.'),
-      ph(1,'Son deseos que me ilusionan.','Me gustaría vivirlos contigo.')]),
-    film(7,'Mi vida eres tú',2,2,'La dedicatoria que reúne todo lo que quiero que recuerdes de esta historia.',[
+      ph(1,'Gracias por esa forma tan tuya','de hacerme sonreír.'),
+      ph(2,'Por cada abrazo,','por cada palabra, por cada día.'),
+      av('olas','Por la vida que construimos','juntos, paso a paso.'),
+      pa('cielo','Por hacerme sentir amada','como nunca imaginé.'),
+      ph(1,'Gracias por existir','y por ser mío.')]),
+    film(5,'Me enamoras cada día',2,1,'No sé cómo lo haces, pero cada día me enamoro de ti otra vez.',[
+      ph(2,'Me encanta tu manera de ser.'),
+      pa('mar','Tu forma de mirarme,','tu forma de hacerme reír.'),
+      ph(1,'No sé cómo lo haces,','pero cada día me enamoras otra vez.'),
+      av('atardecer','Y aunque pase el tiempo,','te sigo mirando con el mismo amor.'),
+      pa('cielo','Mi corazón sigue latiendo','más fuerte cuando llegas.'),
+      ph(2,'Alejandro Sotelo,','estoy perdidamente enamorada de ti.')],memory),
+    film(6,'Para toda la vida',1,0,'Lo que sueño a tu lado, hoy y siempre.',[
+      pa('cielo','Cuando pienso en el futuro,','siempre te veo a ti.'),
+      ph(1,'Quiero seguir construyendo','nuestro hogar contigo.'),
+      av('olas','Despertar a tu lado,','compartir cada día y cada sueño.'),
+      ph(2,'Celebrar contigo lo bueno','y abrazarnos en lo difícil.'),
+      pa('atardecer','Quiero envejecer a tu lado,','tomada de tu mano.'),
+      ph(1,'Hoy, mañana y siempre,','quiero que sea contigo.')]),
+    film(7,'Mi todo',2,2,'La declaración que reúne todo: tú eres mi esposo, mi casa y mi todo.',[
       av('atardecer','Si te llevas algo','de estas películas…'),
-      ph(2,'Que sea la certeza','de que eres muy especial para mí.'),
-      pa('mar','Que me encanta tenerte en mi vida','y sonreír cuando pienso en ti.'),
-      ph(1,'Que quiero cuidarte, consentirte','y llenarte de cariño.'),
-      pa('cielo','Que mi deseo es tenerte cerquita','y abrazarte muy fuerte.'),
-      ph(2,'Te quiero muchísimo.','Mi vida eres tú, Alejandro Sotelo. ❤️')])
+      ph(2,'Que sea esto:','eres mi esposo.'),
+      pa('mar','Eres mi casa,','mi refugio, mi lugar seguro.'),
+      ph(1,'Eres mi razón de ser,','lo que le da sentido a todo.'),
+      pa('cielo','Sin ti nada tendría sentido,','y contigo todo lo tiene.'),
+      ph(2,'Eres mi todo.','Mi vida eres tú, Alejandro Sotelo. ❤️')])
   ];
-  const serie=(num,titulo,n,track,sinopsis,episodios)=>({num,tipo:'serie',titulo,anio:2026,clasificacion:'TP',imagen:portada(n),musica:tracks[track].src,cancion:tracks[track].titulo,sinopsis,creditos:[['Para','Alejandro Sotelo'],['Escrito con','Mucho cariño']],episodios:episodios.map(([titulo,escenas])=>({titulo,duracion:74,descripcion:titulo,escenas,interaccion:null,recompensa:''}))});
+  const serie=(num,titulo,n,track,sinopsis,episodios)=>({num,tipo:'serie',titulo,anio:2026,clasificacion:'TP',imagen:portada(n),musica:tracks[track].src,cancion:tracks[track].titulo,sinopsis,creditos:[['Para','Mi esposo, Alejandro Sotelo'],['Escrito con','Todo mi amor']],episodios:episodios.map(([titulo,escenas])=>({titulo,duracion:74,descripcion:titulo,escenas,interaccion:null,recompensa:''}))});
   const series=[
-    serie(8,'Un lugar en mis pensamientos',1,1,'Tres capítulos para contarte lo que siento cuando pienso en ti.',[
-      ['Tu forma de hacerme sonreír',[pa('cielo','Hay una sonrisa','que empieza cuando te pienso.'),ph(1,'Me encanta tu manera de ser,','lo que hace que seas tú.'),pa('mar','No necesito explicarlo todo','para saber que me hace bien sentirlo.'),ph(2,'Despiertas en mí','sentimientos muy lindos.'),av('olas','Quise convertir esa emoción','en palabras que puedas guardar.'),ph(1,'Alejandro, me encanta','tenerte en mi vida.')]],
-      ['Eso que me encanta de ti',[ph(2,'Hay algo en ti','que no sé explicar del todo.'),pa('atardecer','Lo noto cuando te pienso,','cuando mi corazón se llena de cariño.'),ph(1,'Es esa manera tan tuya','de ser alguien especial para mí.'),av('atardecer','Me gustaría seguir descubriendo','las cosas que te hacen sonreír.'),pa('cielo','Escucharte con curiosidad,','con atención y con ternura.'),ph(2,'Y recordarte lo bonito','que es coincidir contigo.')]],
-      ['Palabras para tener cerquita',[pa('mar','Estas palabras son para ti.','Para cuando quieras volver a ellas.'),ph(1,'Para recordarte que hay alguien','que piensa en ti con cariño.'),av('olas','Que sonríe por ti','y desea tenerte cerquita.'),ph(2,'Que quiere abrazarte fuerte','y hacerte sentir especial.'),pa('atardecer','Guárdalas como un abrazo','al que puedes regresar.'),ph(1,'Te quiero muchísimo,','mi querido Alejandro.')]]
+    serie(8,'Declaración de amor',1,1,'Tres capítulos para decirte, sin guardarme nada, cuánto te amo.',[
+      ['Te amo',[pa('cielo','Hay palabras que se dicen poco','y se sienten todo el tiempo.'),ph(1,'Hoy quiero decirla fuerte:','te amo.'),pa('mar','Te amo en los días bonitos','y en los días difíciles.'),ph(2,'Te amo cuando ríes,','cuando hablas, cuando me miras.'),av('olas','Te amo con todo lo que soy','y con todo lo que tengo.'),ph(1,'Te amo, Alejandro.','Hoy y siempre.')]],
+      ['Lo que despiertas en mí',[ph(2,'Contigo aprendí','lo que es amar de verdad.'),pa('atardecer','Despiertas en mí','el amor más bonito que he sentido.'),ph(1,'Me das paz, me das fuerza,','me das alegría.'),av('atardecer','Haces que mi vida','tenga más luz y más sentido.'),pa('cielo','Por ti quiero ser','mejor cada día.'),ph(2,'Porque tú me haces','la mujer más feliz.')]],
+      ['Siempre tuya',[pa('mar','Estas palabras son para ti,','para cuando quieras volver a ellas.'),ph(1,'Para recordarte que hay una mujer','que te ama con toda su alma.'),av('olas','Que es tu esposa','y se siente orgullosa de serlo.'),ph(2,'Que te elige cada mañana','y te sueña cada noche.'),pa('atardecer','Que es tuya,','hoy y para siempre.'),ph(1,'Te amo, mi esposo.','Siempre tuya.')]]
     ]),
-    serie(9,'Los detalles que quiero regalarte',2,0,'Cuidado, gratitud y deseos para lo que nos gustaría compartir.',[
-      ['Que el cariño se note',[ph(2,'Quiero que el cariño','se note en mis detalles.'),pa('cielo','En preguntarte cómo estás','y escuchar de verdad la respuesta.'),ph(1,'En hacer espacio','para compartir un momento contigo.'),av('atardecer','En palabras amables,','en respeto y en atención.'),pa('mar','En recordarte que tus sentimientos','también me importan.'),ph(2,'Quiero cuidarte bonito,','Alejandro.')]],
-      ['Gracias por estar en mi vida',[pa('atardecer','Hay agradecimientos','que quiero decir en voz alta.'),ph(1,'Gracias por las sonrisas','que despiertas en mí.'),ph(2,'Por esa forma tan tuya','de quedarte en mis pensamientos.'),av('olas','Por inspirarme estas ganas','de dar cariño y de estar cerca.'),pa('cielo','Me alegra poder regalarte','algo que nace de lo que siento.'),ph(1,'Hoy mi agradecimiento','lleva tu nombre.')]],
-      ['Deseos para lo que viene',[pa('cielo','Me gustaría seguir conociéndote','con calma y con ilusión.'),ph(2,'Escuchar lo que sueñas','y lo que quieres alcanzar.'),av('atardecer','Encontrar momentos para estar cerca,','sin necesitar un gran plan.'),ph(1,'Sumar sonrisas, canciones','y abrazos que aún están por llegar.'),pa('mar','Cuidar lo bonito de este cariño','con atención y respeto.'),ph(2,'Y que sepas, cada día,','lo especial que eres para mí. ❤️')]]
+    serie(9,'Nuestro hogar',2,0,'Tú, yo y el hogar que construimos con amor.',[
+      ['Tus brazos, mi lugar',[ph(2,'Hay un lugar en el mundo','donde todo está bien.'),pa('cielo','Ese lugar','son tus brazos.'),ph(1,'Ahí se me olvida el cansancio,','ahí se calma todo.'),av('atardecer','Ahí me siento protegida,','amada y en paz.'),pa('mar','Ahí quiero quedarme','toda la vida.'),ph(2,'Tus brazos son mi casa,','mi amor.')]],
+      ['Gracias por esta vida',[pa('atardecer','Gracias por la vida','que compartimos.'),ph(1,'Por tu esfuerzo,','por tu cariño, por tu paciencia.'),ph(2,'Por cada día que construimos','nuestro hogar juntos.'),av('olas','Por hacerme sentir','que nunca estoy sola.'),pa('cielo','Todo lo bonito que tengo','lleva tu nombre.'),ph(1,'Gracias, esposo mío,','por ser mi todo.')]],
+      ['Para siempre contigo',[pa('cielo','Que cada día de mi vida','empiece y termine contigo.'),ph(2,'Que sigamos riendo,','soñando y cuidándonos.'),av('atardecer','Que nuestro amor','siga creciendo con los años.'),ph(1,'Que nunca te falte','mi abrazo ni mi amor.'),pa('mar','Porque tú eres mi razón de ser,','mi casa y mi todo.'),ph(2,'Para siempre contigo,','Alejandro. ❤️')]]
     ])
   ];
   peliculas[2].imagen='assets/ambiente/atardecer.webp';
@@ -111,10 +111,10 @@ Con todo mi cariño. ❤️`;
   peliculas[6].imagen='assets/ambiente/mar.webp';
   series[1].imagen='assets/ambiente/atardecer.webp';
   c.temporadas.push(...peliculas,...series);
-  c.extras=[{titulo:'Tu manera de ser',img:foto(1),texto:'Eso tan tuyo que me hace sonreír y despierta en mí sentimientos lindos.'},{titulo:'Mi deseo de hoy',img:foto(2),texto:'Tenerte cerquita, abrazarte fuerte y recordarte lo especial que eres para mí.'},{titulo:'Gracias, Alejandro',img:foto(1),texto:'Me encanta tenerte en mi vida y poder regalarte estas palabras de cariño.'},{titulo:'Lo que deseo contigo',img:foto(2),texto:'Conocerte más, hacer tiempo para estar cerca y acompañarte con ternura.'}];
-  Object.assign(c.final,{titulo:'Mi querido Alejandro',imagen:portada(1),sinopsis:'Una carta para recordarte lo especial que eres para mí.',preguntas:['¿Qué parte de esta dedicatoria te hizo sonreír?','¿Qué detalle te hace sentir más querido?','¿Qué te gustaría que compartiéramos cuando estemos cerquita?','¿Qué meta tuya te gustaría contarme?','¿Qué palabras te gustaría regalarme después de ver esta historia?'],carta:()=>carta});
-  c.creditos=[['Para','Alejandro Sotelo'],['Dedicatoria','Con todo mi cariño'],['Historia','Inspirada en los dos mensajes recibidos'],['Banda sonora',tracks.map(t=>t.titulo).join(' · ')],['Fotografías','Dos imágenes proporcionadas para esta dedicatoria'],['Paisajes y clips','Unsplash y Pexels · escenas de ambiente'],['Fuentes de ambiente','unsplash.com · pexels.com/video/ocean-sunset-view-854999/ · pexels.com/video/ocean-waves-during-sunset-1093650/'],['','Te quiero muchísimo. Mi vida eres tú.']];
-  c.postCreditos={imagen:foto(2),etiqueta:'TODAVÍA HAY ALGO PARA TI',texto:'Alejandro, nunca dudes de lo especial que eres.',anuncio:'Mi deseo sigue siendo el mismo',subtitulo:'Tenerte cerquita y abrazarte fuerte.',sorpresa:'Te quiero muchísimo, mi vida. ❤️'};
+  c.extras=[{titulo:'Mi esposo',img:foto(1),texto:'El hombre que elegí y que elegiría una y mil veces más.'},{titulo:'Mi casa',img:foto(2),texto:'Mi hogar no es un lugar: son tus brazos, tu voz y tu amor.'},{titulo:'Mi razón de ser',img:foto(1),texto:'Todo lo que soy y todo lo que sueño tiene tu nombre.'},{titulo:'Mi todo',img:foto(2),texto:'Sin ti nada tendría sentido; contigo todo lo tiene. Te amo.'}];
+  Object.assign(c.final,{titulo:'Mi amor, mi Alejandro',imagen:portada(1),sinopsis:'Mi declaración de amor para ti: mi esposo, mi casa, mi todo.',preguntas:['¿Qué parte de esta declaración te llegó más al corazón?','¿Qué es lo que más te gusta de nuestro hogar?','¿Qué sueño quieres que cumplamos juntos?','¿Cuándo supiste que yo era para ti?','¿Qué le dirías hoy a tu esposa después de ver esto?'],carta:()=>carta});
+  c.creditos=[['Para','Mi esposo, Alejandro Sotelo'],['De','Tu esposa, que te ama'],['Historia','Una declaración de amor'],['Banda sonora',tracks.map(t=>t.titulo).join(' · ')],['Fotografías','Nuestras fotos'],['Paisajes y clips','Unsplash y Pexels · escenas de ambiente'],['Fuentes de ambiente','unsplash.com · pexels.com/video/ocean-sunset-view-854999/ · pexels.com/video/ocean-waves-during-sunset-1093650/'],['','Eres mi esposo, mi casa y mi todo. Mi vida eres tú.']];
+  c.postCreditos={imagen:foto(2),etiqueta:'TODAVÍA HAY ALGO PARA TI',texto:'Alejandro, tú eres mi razón de ser.',anuncio:'Nuestra historia continúa',subtitulo:'Hoy, mañana y toda la vida.',sorpresa:'Te amo, esposo mío. ❤️'};
   document.addEventListener('DOMContentLoaded',()=>{
     if(['player','splash','password','profiles'].includes(document.body.dataset.page))return;
     [['canciones.html','♫','Nuestras canciones','16px','#e50914'],['recuerdos.html','▣','Tus fotografías','62px','#303030']].forEach(([href,icon,label,bottom,background])=>{
