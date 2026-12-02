@@ -3,7 +3,7 @@
  const c=window.TDN;
  const foto=n=>`assets/fotos/foto-${String(n).padStart(2,'0')}.webp`;
  const portada=n=>`assets/fotos/portada-${String(n).padStart(2,'0')}.webp`;
- const tracks=[['Algo se enciende — Jósean Log','algo-se-enciende'],['Angel — Sarah McLachlan','angel-sarah'],['Ángel — Yuridia','angel-yuridia'],['Angel of Harlem — U2','angel-of-harlem'],['En vez de huir — Jósean Log','en-vez-de-huir']].map(([titulo,slug])=>({titulo,src:`assets/audio/${slug}.mp3`}));
+ const tracks=[['Algo se enciende — Jósean Log','algo-se-enciende-46'],['Angel — Sarah McLachlan','angel-sarah'],['Ángel — Yuridia','angel-yuridia'],['Angel of Harlem — U2','angel-of-harlem'],['En vez de huir — Jósean Log','en-vez-de-huir']].map(([titulo,slug])=>({titulo,src:`assets/audio/${slug}.mp3`}));
  const clip={img:'assets/video/recuerdo.mp4',poster:'assets/fotos/video.webp'};
  const olas={img:'assets/ambiente/olas.mp4',poster:'assets/ambiente/olas.webp'};
  const sunset={img:'assets/ambiente/atardecer.mp4',poster:'assets/ambiente/atardecer.webp'};
