@@ -1508,7 +1508,7 @@
     const games = EPS.filter((ep) => ep.interaccion && GAMES[ep.interaccion.tipo]);
     const arcadeId = param("arcade");
     const arcades = [
-      { id: "memory", name: "Memorama de fotos", type: "Memoria", desc: "Encuentra las parejas con las fotos de Claudia y Jose.", img: F.t3 }
+      { id: "memory", name: "Memorama de fotos", type: "Memoria", desc: "Encuentra las parejas con las fotos de Lau y Jose.", img: F.t3 }
     ];
     const arcade = arcades.find((x) => x.id === arcadeId);
     const selected = games.find((ep) => ep.id === param("j"));
