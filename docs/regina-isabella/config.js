@@ -100,7 +100,7 @@ window.TDN = (function () {
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación o clip vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/v/
   // Vs(n): video del papá CON SU VOZ (escena con sonido)
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=2", poster: "assets/video/v/" + n + ".webp?v=2", texto: t });
   const Vs = (n, ...t) => ({ video: "assets/video/v/" + n + ".mp4?v=1", texto: t });
   const Fv = (n, ...t) => ({ img: "assets/fotos/v/" + n + ".webp?v=1", texto: t });
   const son = (i) => ({ musica: M.temporadas[i], cancion: M.canciones[i] });
@@ -109,12 +109,12 @@ window.TDN = (function () {
   const temporadas = [
     /* =================== PELÍCULAS =================== */
     {
-      num: 0, tipo: "pelicula", titulo: "Felices 12, Mi Niña", anio: 2026, clasificacion: "TP",
+      num: 0, tipo: "pelicula", titulo: "Feliz Cumpleaños Regina", anio: 2026, clasificacion: "TP",
       imagen: F.t0, ...son(0), top10: true,
       sinopsis: "Las palabras de tu papá por tu cumpleaños número 12. No importa la distancia: hoy está contigo.",
       creditos: cred(["Guion", "Tu papá, con todo su corazón"], ["Banda sonora", M.canciones[0]]),
       episodios: [{
-        titulo: "Felices 12, Mi Niña", duracion: 150,
+        titulo: "Feliz Cumpleaños Regina", duracion: 150,
         descripcion: "Lo que tu papá quiere decirte hoy.",
         escenas: [
           V("titulo", "Hola, mi niña.", "¿Cómo estás?"),
@@ -124,7 +124,7 @@ window.TDN = (function () {
           V("pastel", "Y felices 12, mi niña.", "🎂"),
           Fv("p07", "Sabes que te quiero mucho", "y te extraño mucho,"),
           V("distancia", "pero hoy, en tu cumpleaños,", "quiero que te la pases muy bien."),
-          Fv("p09", "Y si ves esto después de un tiempo,", "ojalá te la hayas pasado muy bien."),
+          Fv("q05", "Y si ves esto después de un tiempo,", "ojalá te la hayas pasado muy bien."),
           V("abrazo", "Te mando un fuerte abrazo", "y un besote."),
           Fv("p02", "Que seas feliz, mi niña. Te quiero mucho, Regina.", "Acuérdate: siempre estaré contigo para lo que ocupes. ❤")
         ],
@@ -143,12 +143,12 @@ window.TDN = (function () {
           V("princesa", "Desde el primer día", "fuiste mi princesita."),
           Fv("p08", "Tu carita de cumpleaños,", "tu vestido de princesa…"),
           Fv("p03", "Tu sonrisa", "ilumina cualquier lugar."),
-          V("flores", "Tus ojitos", "tienen toda la alegría del mundo."),
+          Fv("q04", "Mi niña con estilo,", "la más bonita del mundo. 😎"),
           Fv("p06", "Mi niña valiente,", "arriba de su caballo. 🐴"),
-          V("cachorro", "Tan tierna,", "tan llena de vida."),
-          Fv("p05", "Cada foto tuya", "es un tesoro para mí."),
-          V("ocaso", "Ojalá supieras", "lo orgulloso que estoy de ti."),
-          Fv("p04", "Eres lo más bonito", "que me ha dado la vida."),
+          Fv("q14", "Tan tierna,", "tan llena de vida. 🐶"),
+          Fv("q07", "Cada foto tuya", "es un tesoro para mí."),
+          Fv("q11", "Esa sonrisa traviesa", "que tanto extraño."),
+          Fv("q09", "Eres lo más bonito", "que me ha dado la vida."),
           V("estrella", "Princesita mía,", "siempre estoy contigo. ✨")
         ],
         recompensa: "Cupón: una corona de princesa para tu próximo cumpleaños 👑"
@@ -165,14 +165,14 @@ window.TDN = (function () {
         escenas: [
           V("cuatro", "Han pasado 4 años", "desde la última vez que te vi."),
           V("ventana", "Y no ha pasado un solo día", "sin que piense en ti."),
-          Fv("p07", "Me acuerdo de tu carita", "y se me llena el corazón."),
+          Fv("q08", "Me acuerdo de tu carita", "y se me llena el corazón."),
           V("estrella", "Cada noche miro al cielo", "y pienso en ti."),
-          Fv("p01", "Guardo nuestras fotos", "como lo más valioso que tengo."),
+          Fv("q15", "Guardo nuestras fotos", "como lo más valioso que tengo."),
           V("luces", "Aunque haya muchos kilómetros", "entre tú y yo…"),
-          Fv("p09", "…tú sigues aquí,", "en mi corazón, todos los días."),
-          V("telefono", "Si un día quieres hablarme,", "aquí está tu papá."),
+          Fv("q10", "…tú sigues aquí,", "en mi corazón, todos los días."),
+          Fv("q12", "Tu carita dormida,", "tan tranquila. 🌙"),
           V("amanecer", "Sueño con el día", "en que te vuelva a ver."),
-          Fv("p02", "Te extraño mucho, mi niña.", "Y te quiero todavía más. ❤")
+          Fv("q17", "Te extraño mucho, mi niña.", "Y te quiero todavía más. ❤")
         ],
         recompensa: "Cupón: una tarde entera para platicar de todo lo que quieras ☕"
       }]
@@ -187,15 +187,15 @@ window.TDN = (function () {
         descripcion: "Lo que papá desea para ti.",
         escenas: [
           V("orgullo", "Hoy cumples 12", "y estoy muy orgulloso de ti."),
-          Fv("p03", "Eres mi alegría,", "la verdad de mi vida."),
+          Fv("q02", "Eres mi alegría,", "la verdad de mi vida."),
           V("deseos", "Que todas tus metas se cumplan", "y todos tus sueños se hagan realidad."),
           V("catedral", "Que Dios te cuide", "en cada paso que des."),
-          Fv("p06", "Que nunca te falte el valor", "para ir por lo que quieres."),
+          Fv("q16", "Que nunca te falte el valor", "para ir por lo que quieres."),
           V("vuelo", "Que llegues tan lejos", "como tú quieras llegar."),
-          Fv("p08", "Que este año esté lleno", "de risas y momentos bonitos."),
-          V("mar", "Que seas muy, muy feliz,", "mi niña."),
+          Fv("q03", "Que este año esté lleno", "de risas y momentos bonitos."),
+          Fv("q13", "Que seas muy, muy feliz,", "mi niña."),
           V("siempre", "Y acuérdate siempre:", "estaré contigo para lo que ocupes."),
-          Fv("p04", "Tú eres mi refugio", "y mi verdad, Regina. ❤")
+          Fv("q18", "Tú eres mi refugio", "y mi verdad, Regina. ❤")
         ],
         recompensa: "Cupón: papá te cumple un deseo de cumpleaños 🌟"
       }]
@@ -213,10 +213,10 @@ window.TDN = (function () {
           descripcion: "El tiempo pasa, el cariño no.",
           escenas: [
             V("cuatro", "4 años", "pensando en ti."),
-            Fv("p09", "Has crecido tanto", "y yo no he dejado de quererte."),
+            Fv("q06", "Has crecido tanto", "y yo no he dejado de quererte."),
             V("ciudad", "La distancia es grande,", "pero mi cariño es más grande."),
             Fv("p01", "Siempre serás", "mi niña."),
-            V("olas", "El tiempo pasa,", "el amor de papá se queda. ❤")
+            Fv("q01", "El tiempo pasa,", "el amor de papá se queda. ❤")
           ],
           recompensa: "Cupón: una tarde de helado con papá 🍦"
         },
@@ -225,9 +225,9 @@ window.TDN = (function () {
           descripcion: "La esperanza de volver a verte.",
           escenas: [
             V("camino", "No importa la distancia,", "un día llegaré."),
-            Fv("p05", "Sueño con volver a verte", "y darte ese abrazo pendiente."),
-            V("perrito", "Con platicar contigo de todo", "y escucharte reír."),
-            V("abrazo", "Te debo muchos abrazos,", "y te los voy a dar todos."),
+            Fv("p05", "Sueño con volver a verte", "y darte un abrazo."),
+            Fv("q04", "Con platicar contigo de todo", "y escucharte reír."),
+            V("abrazo", "Te mando muchos abrazos,", "hasta donde estés."),
             Fv("p07", "Aquí te espero,", "con el corazón abierto. 🤍")
           ],
           recompensa: "Cupón: el reencuentro más bonito del mundo 🤗"
@@ -250,7 +250,7 @@ window.TDN = (function () {
 
   /* 6. DETRÁS DE CÁMARAS */
   const extras = [
-    { titulo: "Casting", img: fo("p05"), texto: "El papel principal siempre fue tuyo, Regina." },
+    { titulo: "Casting", img: fo("q07"), texto: "El papel principal siempre fue tuyo, Regina." },
     { titulo: "Reparto", img: fo("p04"), texto: "Regina Isabella y su papá, que la quiere muchísimo." },
     { titulo: "Banda sonora", img: fo("p07"), texto: M.canciones.join(" · ") },
     { titulo: "Escenas eliminadas", img: fo("p09"), texto: "Las que nos faltan por vivir juntos. Ya llegarán. ✨" }
