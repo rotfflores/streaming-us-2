@@ -38,8 +38,8 @@ window.TDN = (function () {
   const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
   const F = {
     hero: "assets/fotos/hero.webp?v=1",
-    perfilB: fo("perfil-regina"),
-    perfilPareja: fo("perfil-pareja"),
+    perfilB: fo("perfil-regina").replace("v=1","v=2"),
+    perfilPareja: fo("perfil-pareja").replace("v=1","v=2"),
     // t0..t5 también son las cartas del memorama de fotos
     t0: fo("p04"), t1: fo("p09"), t2: fo("p05"),
     t3: fo("p07"), t4: fo("p02"), t5: fo("p08"),
