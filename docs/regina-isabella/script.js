@@ -886,12 +886,29 @@
     player.classList.toggle("no-subs", !subsOn());
     $('[data-a="subs"]').classList.toggle("off", !subsOn());
 
+    // Video con voz: si el navegador bloquea el sonido, sigue en silencio y muestra un botón para activarlo.
+    function hideUnmute() { $("#unmuteBtn")?.remove(); }
+    function showUnmute(v) {
+      if ($("#unmuteBtn")) return;
+      const btn = h('<button id="unmuteBtn" type="button" style="position:absolute;left:50%;top:73%;transform:translate(-50%,-50%);z-index:60;background:#e50914;color:#fff;border:0;border-radius:999px;padding:16px 24px;font:700 1.05rem/1.2 inherit;box-shadow:0 6px 24px rgba(0,0,0,.6);display:flex;gap:10px;align-items:center;white-space:nowrap">🔊 Toca para escuchar a tu papá</button>');
+      const go = (e) => { e.stopPropagation(); e.preventDefault(); Sound.muted = false; if (vol === 0) { vol = 0.8; ls.set("tdn_vol", vol); } applyVol(); v.muted = false; v.volume = vol; v.play().catch(() => {}); $$(".scene video:not(.media-img)", player).forEach((o) => { if (o === v || o.dataset.snd) return; o.dataset.snd = 1; o.volume = 0; o.muted = false; const q = o.play(); if (q && q.then) q.then(() => { o.pause(); o.currentTime = 0; o.volume = vol; }).catch(() => { o.volume = vol; }); }); if (!playing) play(); hideUnmute(); };
+      btn.addEventListener("pointerup", (e) => e.stopPropagation());
+      btn.addEventListener("click", go);
+      player.append(btn);
+    }
+    function playV(v) {
+      if (v.classList.contains("media-img")) { v.play().catch(() => {}); return; }
+      const done = () => { if (v.muted) showUnmute(v); else hideUnmute(); };
+      const p = v.play();
+      if (p && p.then) p.then(done).catch(() => { if (v.muted) return; v.muted = true; v.play().catch(() => {}); showUnmute(v); });
+      else done();
+    }
     function play() {
       if (ended) return;
       playing = true; playBtn.innerHTML = I.pause;
       if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
       if (t >= INTRO) music?.play().catch(() => {});
-      const v = $(".scene.on video"); v?.play().catch(() => {});
+      const v = $(".scene.on video"); if (v) playV(v);
       flash(I.play); poke();
     }
     function pause(showFlash = true) {
@@ -930,9 +947,10 @@
       const beat = t < INTRO ? -1 : Math.min(lines.length - 1, Math.floor(elapsed / per * lines.length));
       if (i !== cur || beat !== curBeat || force) {
         if (i !== cur) {
+          hideUnmute();
           sceneEls.forEach((el, k) => {
             const on = k === i; el.classList.toggle("on", on);
-            const v = $("video", el); if (v) { if (on && playing) { v.currentTime = 0; v.play().catch(() => {}); } else v.pause(); }
+            const v = $("video", el); if (v) { if (on && playing) { v.currentTime = 0; playV(v); } else { v.pause(); if (on) hideUnmute(); } }
           });
           cur = i;
         }
