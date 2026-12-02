@@ -99,8 +99,8 @@ window.TDN = (function () {
 
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación o clip vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/v/
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
-  const Fv = (n, ...t) => ({ img: "assets/fotos/v/" + n + ".webp?v=1", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=" + (n=="beso"?2:1), poster: "assets/video/v/" + n + ".webp?v=" + (n=="beso"?2:1), texto: t });
+  const Fv = (n, ...t) => ({ img: "assets/fotos/v/" + n + ".webp?v=" + (n=="beso"?2:1), texto: t });
   const son = (i) => ({ musica: M.temporadas[i], cancion: M.canciones[i] });
   const cred = (...extra) => [["Protagonizada por", `${P.nombreB} y quien te ama`], ...extra, ["Dirección", "Quien te ama"]];
 
@@ -119,7 +119,7 @@ window.TDN = (function () {
           Fv("p02", "Nos conocimos en el trabajo,", "nos caímos mal a primera vista, jaja,"),
           V("platicar", "y de la nada", "empezamos a platicar."),
           Fv("p13", "De ella, me llamaron la atención sus chamorros,", "y fue a partir de ahí que comenzamos a hablar y a llevarnos."),
-          Fv("p20", "Hasta el punto de darnos", "un primer beso de poquito"),
+          Fv("p20", "Hasta el punto de darnos", "un primer beso de piquito"),
           V("beso", "y después", "uno más apasionado."),
           Fv("p21", "Terminamos un día,", "pero al siguiente no pudimos aguantar estar frente a frente,"),
           V("inolvidable", "y un beso que nunca olvidaremos", "nos unió aún más."),
