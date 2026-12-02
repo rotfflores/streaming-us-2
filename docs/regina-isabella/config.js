@@ -1,7 +1,7 @@
 /* =====================================================================
    TEMPORADAS DE NOSOTROS — Para Regina Isabella (su cumpleaños 12)
    Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
-   Envía: su papá, Jesús Ávila. Recibe: su hija Regina Isabella. Contraseña: Regina.
+   Envía: su papá, Jesús Ávila. Recibe: su hija Regina Isabella. Contraseña: ninguna (Obed la quitó 2026-12-01).
    Nota del cliente: "Sería una felicitación de cumpleaños para mi hija a la cuál no veo hace 4 años".
    Tono: amor de papá, la extraña, esperanza de volver a verla (NO romántico).
    9 fotos + 1 video del papá (sus palabras = película 0 y serie ep. 3 con su voz;
@@ -76,7 +76,7 @@ window.TDN = (function () {
   const acceso = {
     demo: false,
     cualquierClave: false,
-    password: "Regina",
+    password: "",
     pistaPassword: "Tu nombre",
     estreno: ""
   };
