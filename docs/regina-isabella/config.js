@@ -132,12 +132,12 @@ window.TDN = (function () {
       }]
     },
     {
-      num: 1, tipo: "pelicula", titulo: "Mi Princesita", anio: 2026, clasificacion: "TP",
-      imagen: F.t2, ...son(1), top10: true,
-      sinopsis: "Princesita mía, siempre estoy con vos. Una película sobre la niña más bonita del mundo: tú.",
-      creditos: cred(["Reparto", "Regina Isabella y su papá"], ["Banda sonora", M.canciones[1]]),
+      num: 1, tipo: "pelicula", titulo: "Hoy, Tu Cumpleaños", anio: 2026, clasificacion: "TP",
+      imagen: F.t2, ...son(2), top10: true,
+      sinopsis: "Hoy, en tu cumpleaños, papá te extraña más que nunca y piensa en la niña más bonita del mundo: tú.",
+      creditos: cred(["Reparto", "Regina Isabella y su papá"], ["Banda sonora", M.canciones[2]]),
       episodios: [{
-        titulo: "Mi Princesita", duracion: 116,
+        titulo: "Hoy, Tu Cumpleaños", duracion: 116,
         descripcion: "Todo lo que papá ve cuando piensa en ti.",
         escenas: [
           V("princesa", "Desde el primer día", "fuiste mi princesita."),
@@ -156,9 +156,9 @@ window.TDN = (function () {
     },
     {
       num: 2, tipo: "pelicula", titulo: "Cuánto Te Extraño", anio: 2026, clasificacion: "TP",
-      imagen: F.t3, ...son(2), top10: true,
+      imagen: F.t3, ...son(1), top10: true,
       sinopsis: "Cuatro años sin verte y ni un solo día sin pensar en ti. Una película sobre extrañar a una hija.",
-      creditos: cred(["Guion", "Un papá que te extraña"], ["Banda sonora", M.canciones[2]]),
+      creditos: cred(["Guion", "Un papá que te extraña"], ["Banda sonora", M.canciones[1]]),
       episodios: [{
         titulo: "Cuánto Te Extraño", duracion: 116,
         descripcion: "Lo que se siente extrañarte.",
