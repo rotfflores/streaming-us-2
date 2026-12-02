@@ -152,7 +152,7 @@ window.TDN = (function () {
         Fv("y02", "Tú de traje,", "yo de blanco."),
         Fv("y27", "Dos muchachos", "con toda una vida por delante."),
         Fv("y10", "«Juan y Yeni»,", "decía nuestro pastel."),
-        V("esc12", "Prometimos caminar juntos", "con Jehová de por medio."),
+        Fv("salon", "Prometimos caminar juntos", "con Jehová de por medio."),
         Fv("y26", "Y de ese sí", "nació nuestra familia."),
         Fv("y11", "Paseos, playas", "y muchos recuerdos."),
         Fv("y57", "19 años después,", "aquí seguimos."),
@@ -186,7 +186,7 @@ window.TDN = (function () {
         Fv("y14", "Cada ciclo escolar,", "un logro más."),
         Fv("y45", "Graduaciones", "que celebramos juntos."),
         Fv("y23", "Todo lo que hemos construido", "se ve en ellos."),
-        V("n73", "Gracias por esta familia,", "Juan.")
+        Fv("hijos", "Gracias por esta familia,", "Juan.")
       ], { max: 116, recompensa: "Cupón: un día en familia, tú eliges el plan 👨‍👩‍👧‍👦" }),
 
     peli(4, "Días de Playa", T.just, fo("y08"),
@@ -207,7 +207,7 @@ window.TDN = (function () {
       "En los días buenos y en los difíciles, Él nos ha sostenido. Una película de fe y de gratitud.",
       "Gracias por cada día juntos.", [
         V("jehova", "Gracias a Jehová,", "aquí seguimos."),
-        V("esc12", "Él ha estado con nosotros", "en cada paso."),
+        Fv("salon", "Él ha estado con nosotros", "en cada paso."),
         Fv("y02", "Desde el día de nuestra boda", "nos tomó de la mano."),
         Fv("y22", "En los días buenos", "y en los difíciles."),
         Fv("y26", "Nos dio una familia", "y un hogar."),
