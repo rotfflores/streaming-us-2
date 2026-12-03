@@ -829,7 +829,7 @@
     const sceneHtml = (sc, i) => {
       const textOnly = !("img" in sc) && !sc.video;
       return `<div class="scene ${textOnly ? "text-only" : ""}" data-i="${i}">
-        <div class="media-wrap">${sc.video ? `<video src="${esc(sc.video)}" playsinline preload="metadata"></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster)}</div>
+        <div class="media-wrap">${sc.video ? `<video src="${esc(sc.video)}" playsinline preload="metadata"></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster).replace('loading="lazy"', 'loading="eager"')}</div>
         ${textOnly ? `<div class="scene-card"><p>${esc(sc.texto)}</p></div>` : ""}</div>`;
     };
     $("#app").innerHTML = `<div class="player controls-on" id="player">
