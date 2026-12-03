@@ -1013,8 +1013,24 @@
       ended = true; playing = false; playBtn.innerHTML = I.play;
       S.done[ep.id] = true; delete S.watch[ep.id]; save();
       const seasonEnd = ep.e === ep.season.episodios.length;
-      if (seasonEnd) { music?.play().catch(() => {}); rollCredits(() => { fadeMusic(); endScreen(); }); }
+      if (seasonEnd) { music?.play().catch(() => {}); rollCredits(() => { if (ep.cierre) showContinuousEnding(endScreen); else { fadeMusic(); endScreen(); } }); }
       else { fadeMusic(); endScreen(); }
+    }
+    // El mensaje, el anillo real y Elvis continúan después de los créditos sin otra pantalla intermedia.
+    function showContinuousEnding(then) {
+      music?.pause();
+      $$("video", player).forEach(v => v.pause());
+      const el = h(`<div class="continuous-ending title-credits show"><video controls playsinline preload="metadata" src="${esc(ep.cierre)}" poster="assets/fotos/anillo-real.webp" aria-label="Mi compañera de vida"></video><button class="credits-back" aria-label="Volver al inicio">${I.back}</button><p class="ending-error" hidden>No se pudo cargar el cierre. <button type="button">Intentar de nuevo</button></p></div>`);
+      player.append(el);
+      const video = $("video", el), error = $(".ending-error", el);
+      video.volume = Sound.muted ? 0 : vol; video.muted = Sound.muted;
+      const start = () => video.play().catch(() => { video.controls = true; });
+      video.onended = () => { el.remove(); then(); };
+      video.onerror = () => { error.hidden = false; };
+      $(".ending-error button", el).onclick = () => { error.hidden = true; video.load(); start(); };
+      $(".credits-back", el).onclick = () => { video.pause(); go("index.html"); };
+      addEventListener("pagehide", () => video.pause(), { once: true });
+      start();
     }
     function fadeMusic() {
       if (!music) return;
@@ -1128,7 +1144,7 @@
         <div class="reveal-block" id="videoBlock">
           <h2 class="section-title"><span class="tag-red">DESBLOQUEADO</span> Escena oculta</h2>
           <div class="video-box" id="videoBox"></div>
-          <details class="serenata-extra"><summary>Nuestra primera serenata completa</summary><video controls playsinline preload="none" poster="assets/fotos/serenata-01.webp" src="assets/video/serenata-01.mp4"></video></details>
+          <details class="serenata-extra"><summary>Nuestra primera serenata completa</summary><video controls playsinline preload="none" poster="assets/fotos/serenata-01-sin-telefono.webp" src="assets/video/serenata-01-sin-telefono.mp4"></video></details>
           <details class="serenata-extra"><summary>La serenata más reciente completa</summary><video controls playsinline preload="none" poster="assets/fotos/serenata-02.webp" src="assets/video/serenata-02.mp4"></video></details>
           <details class="serenata-extra"><summary>Cuando Estaba Sola · canción completa para Lulú</summary><audio controls preload="none" src="assets/audio/cuando-estaba-sola-completa.mp3"></audio></details>
           ${C.media.audioRemitente ? `<p style="color:var(--netflix-gray);margin-top:1rem">Y un mensaje de voz de ${esc(P.nombreA)}:</p><audio controls preload="none" src="${esc(C.media.audioRemitente)}"></audio>` : ""}
@@ -1225,7 +1241,7 @@
     renderLogos();
     // Nuestra canción acompaña los créditos
     const songSrc = C.media.temporadas?.[3];
-    if (songSrc && !Sound.muted) { const song = new Audio(songSrc); song.loop = true; song.volume = 0.7; song.play().catch(() => {}); }
+    let creditsSong = null; if (songSrc && !Sound.muted) { creditsSong = new Audio(songSrc); creditsSong.loop = true; creditsSong.volume = 0.7; creditsSong.play().catch(() => {}); }
     const roll = $("#roll"), H = roll.offsetHeight + innerHeight;
     let y = 0, speed = 48, last = 0, done = false;
     const step = (ts) => {
@@ -1239,7 +1255,14 @@
 
     function post() {
       $(".credits-ui")?.remove();
+      creditsSong?.pause();
       const p = $("#post"); p.classList.add("show");
+      if (C.media.cierreContinuo) {
+        p.innerHTML = `<div class="continuous-ending"><video controls playsinline preload="metadata" src="${esc(C.media.cierreContinuo)}" poster="assets/fotos/anillo-real.webp" aria-label="Mi compañera de vida"></video><a class="btn btn-gray ending-home" href="index.html">Volver al inicio</a></div>`;
+        const ending = $("video", p); ending.muted = Sound.muted; ending.volume = Sound.muted ? 0 : 0.8; ending.play().catch(() => {});
+        addEventListener("pagehide", () => ending.pause(), { once: true });
+        return;
+      }
       const txt = pc.texto; let i = 0;
       setTimeout(function type() {
         $("#ptext").textContent = txt.slice(0, ++i);

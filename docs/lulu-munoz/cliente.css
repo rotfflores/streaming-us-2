@@ -8,3 +8,5 @@
 @media(max-width:600px) { .home-hero .hero-bg img { content:url('assets/fotos/foto-14.webp'); object-position:center 30%; } }
 
 .serenata-extra{margin:1.2rem 0;padding:1rem;background:#202020;border-radius:.4rem}.serenata-extra summary{cursor:pointer;font-size:1rem;padding:.5rem}.serenata-extra video{display:block;width:100%;max-height:70vh;margin-top:1rem;background:#000}.serenata-extra audio{width:100%;margin-top:1rem}
+
+.continuous-ending{position:absolute;inset:0;z-index:120;background:#000;display:flex;align-items:center;justify-content:center}.continuous-ending>video{width:100%;height:100%;object-fit:contain}.ending-home{position:absolute;right:1rem;top:1rem}.ending-error{position:absolute;bottom:5rem;left:1rem;right:1rem;text-align:center;background:#222;padding:1rem}.ending-error button{font:inherit;padding:.6rem;color:#fff;background:#b20710;border:0;border-radius:.3rem}
