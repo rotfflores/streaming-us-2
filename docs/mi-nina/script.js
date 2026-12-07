@@ -172,6 +172,13 @@
     document.body.classList.add("is-leaving");
     setTimeout(() => (location.href = url), 260);
   }
+  // Atrás/adelante puede restaurar la página con la transición de salida congelada.
+  addEventListener("pageshow", (event) => {
+    document.body.classList.remove("is-leaving");
+    $$(".expand-clone, .loader").forEach((el) => el.remove());
+    // Reconstruye también el progreso y los controles desde el estado guardado.
+    if (event.persisted) location.reload();
+  });
   // Efecto "card to fullscreen": la miniatura crece hasta cubrir la pantalla
   function expandTo(el, url) {
     hidePop();
@@ -994,7 +1001,7 @@
     $$(".p-btn[data-a]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); actions[b.dataset.a](); poke(); }));
     document.addEventListener("fullscreenchange", () => ($('[data-a="full"]').innerHTML = isFs() ? I.unfull : I.full));
     skip.onclick = () => { seek(INTRO); play(); };
-    $("#back").onclick = () => { saveWatch(true); go(`temporada.html?t=${ep.t}`); };
+    $("#back").onclick = () => { pause(false); Sound.introAudio?.pause(); go(`temporada.html?t=${ep.t}`); };
     addEventListener("keydown", (e) => {
       if (ended || e.target.closest("input, textarea")) return;
       const k = e.key.toLowerCase();
@@ -1006,7 +1013,11 @@
       else if (k === "escape" && !isFs()) $("#back").click();
       poke();
     });
-    addEventListener("pagehide", () => saveWatch(true));
+    addEventListener("pagehide", () => {
+      pause(false);
+      Sound.introAudio?.pause();
+      $$("video", player).forEach((video) => video.pause());
+    });
 
     // --- Final del episodio ---
     function finish() {
